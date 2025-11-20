@@ -1,0 +1,1789 @@
+2025-11-18 21:35:52,146 - INFO - === Agent 0 Logger Initialized ===
+2025-11-18 21:36:49,729 - INFO - Running information gathering for env 0
+2025-11-18 21:36:56,837 - INFO - ================================================================================
+2025-11-18 21:36:56,837 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:36:56,837 - INFO - Response: ##Game_situation##:
+1. The controlled unit_id is 1, and the unit type is stalker.
+2. No map borders are near as movement is available in all cardinal directions (North, South, East, West).
+3. The current health status of the unit is 100% and the shield status is 100%.
+4. Enemy units visible are:
+   - Enemy #3 (zealot): Health 100%, Shield 0%, direction Southwest, not currently attackable.
+   - Enemy #4 (stalker): Health 100%, Shield 0%, direction Southeast, attackable.
+   No explicit intentions are visible for enemy units.
+5. Ally units visible are:
+   - Ally #0 (stalker): Health 100%, Shield 0%, direction West, last action noop, no explicit intentions visible.
+   - Ally #2 (stalker): Health 100%, Shield 0%, direction North, last action noop, no explicit intentions visible.
+   - Ally #3 (zealot): Health 100%, Shield 0%, direction Southeast, last action noop, no explicit intentions visible.
+   - Ally #4 (zealot): Health 100%, Shield 0%, direction Northeast, last action noop, no explicit intentions visible.
+6. The controlled stalker is within shooting range of Enemy #4 (stalker), which is attackable. This is optimal for engagement, so repositioning is not required currently.
+
+##Region_of_interest##:
+Enemy #4
+
+##Reasoning_of_region_of_interest##:
+1. Enemy #4 (stalker) is within the controlled unit's shooting range and can be attacked immediately.
+2. Engaging this enemy will contribute directly to the current task of defeating all enemy units.
+3. The controlled unit's allies are nearby, facilitating coordinated attack without repositioning.
+4. Attacking Enemy #4 allows efficient use of the controlled stalker's capabilities while maintaining safety within the sight range.
+2025-11-18 21:36:56,837 - INFO - Token Usage: {'prompt_tokens': 2031, 'completion_tokens': 399, 'total_tokens': 2430, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:36:56,837 - INFO - ================================================================================
+2025-11-18 21:36:56,866 - INFO - ================================================================================
+2025-11-18 21:36:56,866 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:36:56,866 - INFO - Response: ##Game_situation##:
+1. My unit_id is 4, and my unit type is zealot.  
+2. I am not near any map borders since I can move freely in all cardinal directions: North, South, East, and West movements are all available.  
+3. My unit current health status is 100%, and my shield is also at 100%.  
+4. Enemy units visible:  
+   - Enemy #3: zealot, health 100%, shield 0%, located Southwest, not within my shooting range (attack action not available).  
+   - Enemy #4: stalker, health 100%, shield 0%, located Southeast, also not within my shooting range (attack action not available).  
+   - There are no attack actions available currently against any enemy unit, implying enemies are out of shooting range.  
+   - No explicit information on enemy intentions (whether attacking or moving).  
+5. Ally units visible:  
+   - Ally #0: stalker, health 100%, shield 0%, direction West, last action noop.  
+   - Ally #1: stalker, health 100%, shield 0%, direction Southwest, last action noop.  
+   - Ally #2: stalker, health 100%, shield 0%, direction Northwest, last action noop.  
+   - Ally #3: zealot, health 100%, shield 0%, direction South, last action noop.  
+   - All allies are very close (distances ~0.12 to 0.25 units) and currently idle (noop).  
+   - No explicit information about ally intentions.  
+6. My shooting range is 2 units, but enemies are outside this range. Therefore, I need to reposition closer to approach and engage the enemies efficiently in coordination with allies.
+
+##Region_of_interest##:
+Location: Southeast
+
+##Reasoning_of_region_of_interest##:
+1. The closest visible enemy unit is Enemy #4 (stalker) to the Southeast, though just outside shooting range.  
+2. Moving Southeast will allow me to close the distance safely with support from nearby allies.  
+3. Approaching Enemy #4 supports engaging the enemy frontline systematically in cooperation with allies.  
+4. Concentrating efforts towards visible enemy locations rather than unexplored areas aligns with the current task to defeat all enemies.
+2025-11-18 21:36:56,866 - INFO - Token Usage: {'prompt_tokens': 2065, 'completion_tokens': 476, 'total_tokens': 2541, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:36:56,866 - INFO - ================================================================================
+2025-11-18 21:36:57,574 - INFO - ================================================================================
+2025-11-18 21:36:57,574 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:36:57,575 - INFO - Response: ##Game_situation##:
+1. My unit_id is 2, and my unit type is stalker.
+2. I am not near any map borders since movement is available in all four cardinal directions (North, South, East, and West).
+3. My health status is 100% and my shield status is also 100%.
+4. Yes, there are enemy units visible:
+   - Enemy #3: unit type zealot, health 100%, shield 0%, direction Southwest, not in shooting range (attack not available).
+   - Enemy #4: unit type stalker, health 100%, shield 0%, direction Southeast, in shooting range (attack available).
+   Intentions of enemies are not explicitly stated, but they are visible and presumably engaging or moving towards combat.
+5. Yes, ally units visible:
+   - Ally #0: stalker, health 100%, shield 100%, direction Southwest, last action noop, likely holding position.
+   - Ally #1: stalker, health 100%, shield 100%, direction South, last action noop.
+   - Ally #3: zealot, health 100%, shield 100%, direction South, last action noop.
+   - Ally #4: zealot, health 100%, shield 100%, direction Southeast, last action noop.
+   Allies appear grouped near my position with no aggressive action currently.
+6. I am within attack shooting range of enemy #4 (stalker), indicating I am well positioned for engagement. Enemy #3 (zealot) is out of shooting range and located towards the Southwest.
+
+##Region_of_interest##:
+Enemy #4
+
+##Reasoning_of_region_of_interest##:
+1. Enemy #4 (stalker) is within shooting range and can be attacked immediately, which aligns with the goal of defeating all enemy units quickly.
+2. Attacking an enemy stalker poses an immediate threat to myself and nearby allies, so neutralizing this enemy first is strategically sound.
+3. Other enemies like enemy #3 (zealot) are out of shooting range, so focusing fire on the reachable threat is optimal.
+4. Allies are grouped nearby and can support the attack on enemy #4, promoting efficient cooperation.
+5. Engaging an enemy within range maximizes combat efficiency and helps to maintain offensive momentum.
+2025-11-18 21:36:57,575 - INFO - Token Usage: {'prompt_tokens': 2048, 'completion_tokens': 471, 'total_tokens': 2519, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:36:57,575 - INFO - ================================================================================
+2025-11-18 21:36:57,624 - INFO - ================================================================================
+2025-11-18 21:36:57,624 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:36:57,624 - INFO - Response: ##Game_situation##:
+1. My unit_id is 3, and the unit type is zealot.
+2. There are no map borders nearby restricting movement. Movement in all cardinal directions (North, South, East, West) is available.
+3. My current health status is 100%, and shield status is 100%.
+4. Visible enemy units:
+   - Enemy #3: zealot, health 100%, shield 100%, located Southwest at about 0.73 units away; currently cannot be attacked.
+   - Enemy #4: stalker, health 100%, shield 100%, located Southeast at about 0.37 units away; currently cannot be attacked.
+   Both enemies are within sight range but not within shooting range, and no specific enemy actions or attack intentions are provided.
+5. Visible ally units:
+   - Ally #0: stalker, health 100%, shield 100%, located West at about 0.23 units away, last action noop.
+   - Ally #1: stalker, health 100%, shield 100%, located Northwest about 0.12 units away, last action noop.
+   - Ally #2: stalker, health 100%, shield 100%, located North about 0.23 units away, last action noop.
+   - Ally #4: zealot, health 100%, shield 100%, located North about 0.16 units away, last action noop.
+   All allies are close, healthy, and currently idle (noop), with no explicit intentions stated.
+6. The enemy units are close but outside my shooting range (2 units). I am approximately 0.37 to 0.73 units from enemies, but attacks are not currently enabled—likely due to a cooldown or positional constraint. I need to reposition slightly to get into attack range or wait for the attack to become available.
+
+##Region_of_interest##:
+Enemy #4
+
+##Reasoning_of_region_of_interest##:
+1. Enemy #4 (stalker) is the closest enemy unit within sight range at 0.37 units, positioned Southeast and thus approachable.
+2. Attacking the stalker first is tactically sound due to its ranged capability posing a greater threat than zealots.
+3. The allies are clustered around me and appear ready to engage; focusing on the nearest enemy supports quick cooperative engagement.
+4. Engaging Enemy #4 will help leverage team coordination and achieve the task of defeating all enemy units efficiently.
+2025-11-18 21:36:57,624 - INFO - Token Usage: {'prompt_tokens': 2237, 'completion_tokens': 503, 'total_tokens': 2740, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:36:57,624 - INFO - ================================================================================
+2025-11-18 21:36:59,144 - INFO - ================================================================================
+2025-11-18 21:36:59,144 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:36:59,144 - INFO - Response: ##Game_situation##:
+1. Unit_id is 0, unit type is stalker.  
+2. The unit can move North, South, East, and West, so it is not near any map border.  
+3. The health status of the unit is 100.000000%, and the shield status is 100.000000%.  
+4. There are two enemy units visible within sight range and shooting range:  
+   - Enemy #3: zealot, health 100.000000%, shield 0.000000%, direction Southwest, not visible in shooting range, attack not available.  
+   - Enemy #4: stalker, health 100.000000%, shield 0.000000%, direction Southeast, visible in shooting range, able to attack.  
+   Their intentions are not explicitly known, but enemy #4 is in shooting range suggesting potential engagement.  
+5. There are four ally units visible:  
+   - Ally #1: stalker, health 100.000000%, shield 100.000000%, East direction, last action noop, not currently attacking.  
+   - Ally #2: stalker, health 100.000000%, shield 100.000000%, Northeast direction, last action noop.  
+   - Ally #3: zealot, health 100.000000%, shield 100.000000%, East direction, last action noop.  
+   - Ally #4: zealot, health 100.000000%, shield 100.000000%, East direction, last action noop.  
+   They appear grouped near the controlled unit with no current attack actions.  
+6. The controlled unit is inside shooting range of enemies #3 and #4 (attack available only for enemy #3 and #4). Its position relative to these enemies suggests it can engage immediately without repositioning.
+
+##Region_of_interest##:
+Enemy #3
+
+##Reasoning_of_region_of_interest##:
+1. Enemy #3 (zealot) is within shooting range and visible, making it an immediate threat and a suitable target for engagement.  
+2. Attacking this enemy will directly contribute to completing the task of defeating all enemy units.  
+3. Allies are nearby and ready to support combat, facilitating efficient cooperation in eliminating the threat.  
+4. Targeting the closest enemy in range maximizes attack efficiency and reduces downtime.
+2025-11-18 21:36:59,145 - INFO - Token Usage: {'prompt_tokens': 2045, 'completion_tokens': 485, 'total_tokens': 2530, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:36:59,145 - INFO - ================================================================================
+2025-11-18 21:36:59,151 - INFO - Information gathering completed for env 0
+2025-11-18 21:37:05,081 - INFO - ================================================================================
+2025-11-18 21:37:05,081 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:37:05,081 - INFO - Response: ##Info_summary##:
+1. Game Overview: The game is in an early to mid-combat stage where your team (Protoss, including zealots and stalkers) faces enemy zealots and stalkers. Both ally and enemy units are grouped relatively closely but enemies are currently outside your melee attack range.
+2. Your Situation: You control a zealot unit (unit_id 4) at full health and shield. Your sight and attack ranges are sufficient to see allies/enemies but enemies are currently out of your attack range, requiring repositioning.
+3. Your Strategy: As a melee zealot, your strategy is to move aggressively towards enemies while maintaining close formation with allied melee units, focusing on effective target prioritization considering unit type threats and cluster formations for coordinated attacks.
+4. Ally's Strategy: Allies (stalkers and zealots) are idle but positioned near you, suggesting a grouped coordination approach to engage the enemy collectively. Stalkers likely serve ranged support while zealots form the frontline.
+5. Enemy's Strategy: Enemy units (zealot and stalker) appear spread slightly but still clustered, suggesting a similar melee-ranged mix trying to maintain a balanced formation and possibly waiting for your advance.
+6. Key Information: Enemies are not within your attack range requiring movement. Allies are grouped and idle, reinforcing the need for close coordinated positioning before engaging. The current skill logic supports strategic movement using A* pathfinding and dynamic target scoring emphasizing combat power, formation, and focus fire.
+
+##Task_guidance##:
+Implement a melee unit group formation maneuver prioritizing movement to the center of melee allies when available and initiate engagement only when allied melee count is equal or greater than enemy melee count within 2 units, to maximize frontline strength and minimize isolated melee unit exposure.
+
+##Reasoning_of_task##:
+1. Enemies are currently out of melee range, making movement and formation crucial to effective engagement.
+2. Coordinated formation among melee units (zealots) improves survivability and combat effectiveness against enemy melee threats.
+3. Ensuring ally melee count parity or superiority before engagement reduces risk of being overwhelmed by enemy melee units.
+4. This tactical sub-task complements the current strategy of controlled aggressive positioning and target prioritization.
+
+##Skill_guidance##:
+True
+
+##Reasoning_of_skill##:
+1. The current skill already incorporates A* pathfinding for repositioning, melee ally grouping logic, and advanced target prioritization based on unit types and battle state.
+2. The skill’s control logic specifically includes movement towards the center of melee allies and nuanced engagement decisions supportive of the proposed group formation maneuver.
+3. Thus, the current skill adequately supports executing the recommended formation and engagement sub-task.
+2025-11-18 21:37:05,081 - INFO - Token Usage: {'prompt_tokens': 10433, 'completion_tokens': 546, 'total_tokens': 10979, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:37:05,081 - INFO - ================================================================================
+2025-11-18 21:37:20,684 - INFO - ================================================================================
+2025-11-18 21:37:20,684 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:37:20,684 - INFO - Response: ##Info_summary##:
+1. Game Overview: The current situation involves a balanced fight in a 5v5 protoss micro-management scenario. Allies and enemies are closely engaged, with melee and ranged units interacting. The player’s stalker (unit 2) is near allies and in shooting range of at least one enemy stalker.
+2. Your Situation: Your stalker is at full health and shield (100%), positioned roughly in the center of allied units, with mobility in all directions. You are currently able to attack an enemy stalker nearby but the enemy zealots remain out of shooting range.
+3. Your Strategy: The approach is to maintain strategic positioning—staying behind melee allies like zealots while focusing fire on priority targets, especially ranged stalkers within shooting range. The control logic supports kiting melee enemies, coordinating focus attacks, and preserving formation cohesion.
+4. Ally's Strategy: Allies are clustered together at full health, currently holding positions but prepared to engage. Zealots likely hold the frontline melee positions, while stalkers provide ranged support, indicating a combined arms approach.
+5. Enemy's Strategy: Enemies are divided between melee zealots and ranged stalkers. Enemy stalkers engage at range while zealots attempt to close in. Enemies appear to be attempting to engage allied units with a mixed composition, suggesting a balanced offensive strategy.
+6. Key Information: Your stalker is attacking an enemy stalker while melee enemies are close but out of range. Allies are in formation and full health, no damage reported so far. The control logic emphasizes positioning behind melee lines and coordinated focus fire, with the ability to kite melee enemies when threatened.
+
+##Task_guidance##:
+Implement a kiting and focus-fire formation behind allied zealots when enemy melee units are within 4 range and ally zealots are available to hold frontline.
+
+##Reasoning_of_task##:
+1. The stalker is in range to attack but melee enemies (enemy zealots) are close though not yet in range justifying careful positioning.
+2. Staying behind melee allies (zealots) reduces exposure to melee damage while maintaining offensive pressure.
+3. Coordinated focus fire and kiting improves efficiency in eliminating high-priority ranged enemies first.
+4. This task leverages composition strengths and current ally positions, enhancing survivability and damage output.
+
+##Skill_guidance##:
+True
+
+##Reasoning_of_skill##:
+1. The current executing skill emphasizes strategic ranged combat with kiting, focus fire, and positioning behind melee allies consistent with the proposed task.
+2. It incorporates A* pathfinding for movement, threat-based target scoring, and formation control—directly supporting the tactical objective to kite and focus-fire safely.
+2025-11-18 21:37:20,685 - INFO - Token Usage: {'prompt_tokens': 10390, 'completion_tokens': 547, 'total_tokens': 10937, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:37:20,685 - INFO - ================================================================================
+2025-11-18 21:37:32,132 - INFO - ================================================================================
+2025-11-18 21:37:32,132 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:37:32,132 - INFO - Response: ##Info_summary##:
+1. Game Overview: The team is engaged in a balanced 5v5 Protoss stalker and zealot fight, with all units currently at full health and shields. The player controls a stalker with ID 1 that is within shooting range of an enemy stalker and is supported by four allies (two stalkers and two zealots) positioned close around it. The enemies observed are a zealot and a stalker, both at full health and shield. Movement is available in all directions, allowing flexible positioning.
+2. Your Situation: Your stalker unit (ID 1) is healthy with full shields, located centrally with direct line of attack to the enemy stalker. It has good sight and shoot ranges, with multiple allies nearby in formation. Your stalker is currently idle (last action noop) but in a prime position to attack the enemy stalker.
+3. Your Strategy: Maintain aggressive ranged engagement focused on priority targets, especially the enemy stalker currently within range. Utilize focus fire coordinated with allies to maximize damage, avoid enemy melee threats by kiting if necessary, and position defensively behind melee allies. Prioritize targets based on refined scoring that includes enemy unit type, health, distance, and attack focus from allies.
+4. Ally's Strategy: Allies appear to hold position in close formation around your unit, likely to combine melee frontline (zealots) with ranged support (stalkers). They seem prepared for coordinated attacks or defense but currently have no explicit visible intentions beyond being nearby. They probably will engage ordered targets in focus fire to quickly eliminate threats.
+5. Enemy's Strategy: The enemy consists of a stalker and a zealot, positioned southwest and southeast from your perspective. The stalker is within your stalker’s shoot range and is attackable, suggesting the enemy stalker may either be holding position or preparing an attack. The zealot is further away and not attackable presently, possibly intending to flank or close distance for melee combat.
+6. Key Information: Your unit is optimally positioned in range to attack the enemy stalker, supported closely by four healthy allies in nearby positions. Current conditions allow immediate engagement with optimal attack target choice. The dynamic target scoring in place considers both unit priorities and battlefield formation, enabling cooperative focus fire and tactical positioning. Movement freedom allows maneuvering for positioning advantages or safety if threatened by melee.
+
+##Task_guidance##:
+Adjust focus_fire_weight to prioritize enemy Stalkers by 1.5× based on their high threat and immediate attackability where enemy stalker is within shoot range and allies (especially other ranged) are nearby to support focus fire.
+
+##Reasoning_of_task##:
+1. The enemy stalker is the most immediate and attackable threat, so prioritizing it will maximize effective fire and reduce incoming ranged damage.
+2. The proximity of multiple allies enables concentrated focus fire on high-priority targets, improving kill efficiency and reducing enemy combat power rapidly.
+3. Enhancing focus fire on enemy stalkers aligns with the goal to neutralize high-DPS ranged threats before melee units close in.
+
+##Skill_guidance##:
+True
+
+##Reasoning_of_skill##:
+1. The current executing skill (race_melee_ranged_medivac_navi_A_star_score_type_default_center) includes target scoring and focus fire logic optimized for ranged units like stalkers.
+2. It supports coordinated positioning behind melee allies, kiting, and enhanced scoring based on priority and focus fire which fits the need to emphasize attacking enemy stalkers.
+3. It already incorporates advanced movement and attacking decisions that can be tuned for prioritizing immediate attackable stalker targets in the vicinity.
+2025-11-18 21:37:32,132 - INFO - Token Usage: {'prompt_tokens': 10345, 'completion_tokens': 740, 'total_tokens': 11085, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:37:32,132 - INFO - ================================================================================
+2025-11-18 21:37:45,930 - INFO - ================================================================================
+2025-11-18 21:37:45,930 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:37:45,930 - INFO - Response: ##Info_summary##:
+1. Game Overview: The game is in an early combat phase with both teams fully healthy and no units currently damaged or retreating. Allies are closely grouped around the player’s zealot (ID 3) and the visible enemies, consisting of a zealot and a stalker, are detected nearby but currently out of attack range or attack cooldown. The map allows free movement in any direction.
+2. Your Situation: You control a zealot at full health and shields, positioned near allies who are stalkers and another zealot. Enemies are visible within sight but just outside your melee attack range, and attack options are currently unavailable, so repositioning or waiting for attack readiness is necessary.
+3. Your Strategy: The optimal strategy is to use melee positioning to close the gap to enemies efficiently while maintaining formation with allied melee units and leveraging A* pathfinding to reach enemies quickly. The goal is to prioritize high-threat targets when attacking and coordinate with allies for focus fire.
+4. Ally's Strategy: Allies are stalkers and a zealot that are idle but positioned close to you, likely awaiting your movement to initiate engagement. They provide ranged firepower and melee support, suggesting a combined arms approach where stalkers provide coverage while zealots close in.
+5. Enemy's Strategy: Visible enemies are also at full strength and positioned to either engage or defend. The enemy zealot and stalker seem to be maintaining some distance, possibly preparing for attack or kiting melee units. They might be attempting to keep you out of attack range while taking advantage of stalker’s ranged capabilities.
+6. Key Information: The key game state is that enemy units are just outside attack range, with no current attack possible from your zealot. Allies are nearby and healthy but idle. The environment allows movement in all directions with no map restrictions. The control logic skill uses target scoring and movement patterns optimized for melee units, indicating the importance of positioning and choosing the best target to engage.
+
+##Task_guidance##:
+Implement a melee engagement positioning rule to move closer and flank enemy units when enemies are visible but out of attack range and allied melee units (zealots) are within 0.2 units, improving closing distance to enable attacks while maintaining formation cohesion.
+
+##Reasoning_of_task##:
+1. Both enemies are visible and close but not attackable due to distance constraints; closing this gap is essential to initiate damage.
+2. Allies are positioned tightly around the player’s zealot, so leveraging melee allies to flank or surround enemies can increase combat effectiveness and reduce vulnerability during approach.
+3. Proper positioning before attacking ensures that when the attack cooldown is available, multiple units can focus fire immediately, maximizing burst damage.
+
+##Skill_guidance##:
+True
+
+##Reasoning_of_skill##:
+1. The current executing skill employs A* pathfinding for movement towards targets, considers melee and ranged unit distinctions, and emphasizes scoring to select optimal attack targets.
+2. This skill’s logic inherently supports tactical repositioning and coordinated multi-agent engagement, aligning well with the need to close distances strategically and maintain formation before attacking.
+2025-11-18 21:37:45,930 - INFO - Token Usage: {'prompt_tokens': 10635, 'completion_tokens': 625, 'total_tokens': 11260, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:37:45,930 - INFO - ================================================================================
+2025-11-18 21:38:01,588 - INFO - ================================================================================
+2025-11-18 21:38:01,588 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:38:01,588 - INFO - Response: ##Info_summary##:
+1. Game Overview: The current situation is a protoss_5_vs_5 micromanagement battle where your stalker (unit_id 0) and four allied units (two stalkers and two zealots) are engaging two visible enemy units: one zealot and one stalker. Both enemies are at full health and shields. Your unit is in shooting range of both enemies and allies are nearby with full health and shields. The map center is clear for maneuvering, and no units appear to be retreating or currently attacking.
+2. Your Situation: Your stalker has full health (100%) and full shields (100%). Its position allows immediate engagement of enemies within shoot range without repositioning. Movement options are fully available. No actions have been taken yet (last action noop).
+3. Your Strategy: The immediate strategy appears to be to attack enemies efficiently prioritizing targets while maintaining formation near the allies. Given the presence of melee allies (zealots) and ranged allies (stalkers) close by, your stalker should maintain ranged positioning, focus fire on the highest threat, and kite melee enemy units if necessary.
+4. Ally's Strategy: Allies are currently idle but grouped tightly near you. Zealots likely serve as the frontline melee units, with your stalker and allied stalkers playing ranged damage roles. They seem prepared for combined engagement, focusing fire on key targets while maintaining formation for protection and damage synergy.
+5. Enemy's Strategy: The enemy units are staying within their melee and ranged roles: zealot as frontline melee and stalker as ranged support. Their positioning suggests readiness to engage your team in direct combat but currently not advancing aggressively beyond their positions.
+6. Key Information: The key aspects influencing the battle include your optimal attack range positioning, ally and enemy compositions (melee and ranged mix), full health and shields for your unit and allies, and available attack actions against both enemy units. Focus fire coordination and formation positioning are critical to quickly overmatch the two visible enemies.
+
+##Task_guidance##:
+Adjust unit_priorities to increase priority for enemy stalkers by 1.5× and zealots by 1.3× during current engagement since enemy stalker has ranged threat within shoot range and zealot is close for melee threat; implement kiting behavior focused on maintaining optimal distance from enemy melee zealot while concentrating fire on the enemy stalker to minimize ranged damage to your team when enemy melee units are near within 4 units.
+
+##Reasoning_of_task##:
+1. Prioritizing the enemy stalker is crucial because it poses a significant ranged threat; neutralizing it first reduces incoming damage.
+2. Enemy zealots pose immediate melee threat so managing distance by kiting and maintaining formation with zealot allies will improve survivability.
+3. Adjusting the priority dynamically reflects real-time threat assessment and improves focus fire efficiency.
+4. This tactical sub-task leverages the current advantage in health and shield status and proximity to enemies to accelerate defeating enemy units.
+
+##Skill_guidance##:
+True
+
+##Reasoning_of_skill##:
+1. The current skill race_melee_ranged_medivac_navi_A_star_score_type_default_center(obs) includes advanced target scoring, kiting melee units, focus fire coordination, and formation control.
+2. It supports prioritizing targets based on dynamic threat and distance scores, and controls positioning behind melee allies while maintaining optimal combat spacing.
+3. This aligns well with the proposed task to emphasize ranged target prioritization and kiting against melee threats, leveraging existing logic for movement and attack decisions.
+2025-11-18 21:38:01,588 - INFO - Token Usage: {'prompt_tokens': 10427, 'completion_tokens': 723, 'total_tokens': 11150, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:38:01,588 - INFO - ================================================================================
+2025-11-18 21:38:23,504 - INFO - 
+============================================================
+2025-11-18 21:38:23,504 - INFO - Generating actions for env 0
+2025-11-18 21:38:23,504 - INFO - ============================================================
+2025-11-18 21:38:23,528 - INFO - ================================================================================
+2025-11-18 21:38:23,528 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:38:23,528 - INFO - Response: ##Skill_generation##:
+```python
+def score_target(unit):
+    """Enhanced scoring to prioritize attackable enemy Stalkers by 1.5× when allies are nearby for focus fire."""
+    if unit.health <= 0:
+        return -1
+
+    score = 0
+
+    # Base unit priority values
+    unit_priorities = {
+        'colossus': 35.0,
+        'stalker': 30.0,
+        'zealot': 45.0,
+        'marine': 45.0,
+        'marauder': 35.0,
+        'medivac': 30.0,
+        'hydralisk': 30.0,
+        'zergling': 35.0,
+        'baneling': 45.0,
+    }
+
+    # Matchup multipliers
+    unit_counters = {
+        'colossus': {'colossus': 1.2, 'stalker': 1.0, 'zealot': 1.5},
+        'stalker': {'colossus': 1.2, 'stalker': 1.0, 'zealot': 1.5},
+        'zealot': {'colossus': 1.2, 'stalker': 1.0, 'zealot': 1.5},
+        'marine': {'marine': 1.5, 'medivac': 1.0, 'marauder': 1.2},
+        'marauder': {'marine': 1.5, 'medivac': 1.0, 'marauder': 1.2},
+        'medivac': {'marine': 1.5, 'medivac': 1.0, 'marauder': 1.2},
+        'hydralisk': {'hydralisk': 1.0, 'zergling': 1.2, 'baneling': 1.5},
+        'zergling': {'hydralisk': 1.2, 'zergling': 1.5, 'baneling': 1.0},
+        'baneling': {'hydralisk': 1.2, 'zergling': 1.5, 'baneling': 1.0},
+    }
+
+    base_priority = unit_priorities.get(unit.unit_type.lower(), 5.0)
+    own_is_ranged = obs_data.own_unit_type.lower() not in ['zealot', 'zergling', 'baneling']
+    matchup_mult = unit_counters.get(obs_data.own_unit_type.lower(), {}).get(unit.unit_type.lower(), 1.0)
+    base_priority *= matchup_mult
+
+    # Calculate base score with distance factor
+    distance_factor = max((1 - unit.distance) + 1, 0.5)
+    score = base_priority * distance_factor
+
+    # If own unit is ranged, consider nearby ranged allies for distance factor modification
+    if not own_is_ranged:
+        range_ally = [ally for ally in obs_data.allies if ally.unit_type.lower() not in ['zealot', 'zergling', 'baneling']]
+        if range_ally:
+            ally_x = sum(ally.position[0] for ally in range_ally) / len(range_ally)
+            ally_y = sum(ally.position[1] for ally in range_ally) / len(range_ally)
+            ally_distance = ((ally_x - unit.position[0])**2 + (ally_y - unit.position[1])**2)**0.5
+            distance_factor = max((1 - ally_distance) + 1, 0.5)
+            score *= distance_factor
+
+    # Prioritize enemy stalkers 1.5× if attackable and allies nearby (especially other ranged allies)
+    if unit.unit_type.lower() == 'stalker' and unit.can_attack:
+        # Check allies near this unit within shoot range (normalized distance <= own_sight_range)
+        allies_in_range = [ally for ally in obs_data.allies
+                          if ((ally.position[0] - unit.position[0])**2 + (ally.position[1] - unit.position[1])**2)**0.5
+                          <= (obs_data.own_shoot_range / obs_data.own_sight_range)]
+        # Check at least one ally present and one ranged ally present
+        ranged_allies_in_range = [ally for ally in allies_in_range if ally.unit_type.lower() not in ['zealot', 'zergling', 'baneling']]
+        if allies_in_range and ranged_allies_in_range:
+            score *= 1.5
+
+    # Additional modifiers for focus fire
+    num_attackers = sum(1 for ally in obs_data.allies if ally.last_action is not None and ally.last_action >= 6 and ally.last_action - 6 == unit.id)
+    if unit.id == (obs_data.last_action - 6 if obs_data.last_action is not None else -1):
+        persistence_bonus = 2.0
+        score *= persistence_bonus
+
+    if num_attackers > 0:
+        focus_bonus = 1.2 ** num_attackers
+        if num_attackers >= 3 and unit.id != (obs_data.last_action - 6 if obs_data.last_action is not None else -1) and obs_data.own_unit_type.lower() in ['zergling', 'baneling']:
+            focus_bonus = 0.5
+        score *= focus_bonus
+
+    # Health factor: lower health enemies are more prioritized
+    health_factor = (1 - unit.health) + 1
+    score *= health_factor
+
+    return score
+```
+
+##Replaced_name##:
+stalker_focus_fire_priority_attackable_stalkers
+
+##Updated_docstring##:
+Enhances target scoring to prioritize attackable enemy Stalkers by 1.5× when supported by nearby allies, especially other ranged units, to improve focus fire effectiveness. Includes modifiers for distance, health, and persistence in targeting to maximize combat coordination and efficiency for stalker units in protoss_5_vs_5 scenarios.
+2025-11-18 21:38:23,528 - INFO - Token Usage: {'prompt_tokens': 10340, 'completion_tokens': 1298, 'total_tokens': 11638, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:38:23,528 - INFO - ================================================================================
+2025-11-18 21:38:59,299 - INFO - ================================================================================
+2025-11-18 21:38:59,299 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:38:59,299 - INFO - Response: ##Skill_generation##:
+```python
+def control_logic():
+    import math
+
+    # Extract relevant data for melee allies and enemies
+    melee_ally_types = ['zealot', 'zergling', 'baneling']
+    melee_enemy_types = ['zealot', 'zergling', 'baneling']
+    
+    # Filter melee allies and melee enemies within 2 units distance 
+    melee_allies = [ally for ally in obs_data.allies if ally.unit_type and ally.unit_type.lower() in melee_ally_types and ally.distance <= 2.0]
+    melee_enemies = [enemy for enemy in obs_data.enemies if enemy.unit_type and enemy.unit_type.lower() in melee_enemy_types and enemy.distance <= 2.0]
+
+    # Count melee allies and melee enemies within 2 units
+    num_melee_allies = len(melee_allies)
+    num_melee_enemies = len(melee_enemies)
+
+    attack_actions = [a for a in obs_data.available_actions if a >= 6]
+
+    # If there are enemies visible
+    if obs_data.enemies:
+        # Attempt to find melee allies and move to their center if any exist and we are melee unit
+        if obs_data.own_unit_type and obs_data.own_unit_type.lower() in melee_ally_types:
+            if melee_allies:
+                # Compute center position of melee allies (including self)
+                center_x = sum(ally.position[0] for ally in melee_allies) / num_melee_allies
+                center_y = sum(ally.position[1] for ally in melee_allies) / num_melee_allies
+
+                # If not close enough to center, move towards it to maintain formation
+                dist_to_center = math.hypot(center_x, center_y)
+                if dist_to_center > 0.05:
+                    # Directional movement decision: choose the cardinal direction that reduces distance efficiently
+                    # Prefer the axis with the largest displacement
+                    dx = center_x
+                    dy = center_y
+                    abs_dx = abs(dx)
+                    abs_dy = abs(dy)
+
+                    # Choose direction prioritizing larger axis displacement
+                    if abs_dx >= abs_dy:
+                        if dx > 0 and obs_data.can_move.get('move_east', False):
+                            return move_east()
+                        elif dx < 0 and obs_data.can_move.get('move_west', False):
+                            return move_west()
+                        # If cannot move in preferred x direction try y direction next
+                        if dy > 0 and obs_data.can_move.get('move_north', False):
+                            return move_north()
+                        elif dy < 0 and obs_data.can_move.get('move_south', False):
+                            return move_south()
+                    else:
+                        if dy > 0 and obs_data.can_move.get('move_north', False):
+                            return move_north()
+                        elif dy < 0 and obs_data.can_move.get('move_south', False):
+                            return move_south()
+                        # If cannot move in preferred y direction try x direction next
+                        if dx > 0 and obs_data.can_move.get('move_east', False):
+                            return move_east()
+                        elif dx < 0 and obs_data.can_move.get('move_west', False):
+                            return move_west()
+
+                # Now check melee count condition before engagement
+                if num_melee_allies >= num_melee_enemies and melee_enemies:
+                    # Select closest melee enemy within 2 units to attack if possible
+                    attackable_enemies = [enemy for enemy in melee_enemies if (enemy.id + 6) in attack_actions]
+                    if attackable_enemies:
+                        closest_enemy = min(attackable_enemies, key=lambda e: e.distance)
+                        return attack(closest_enemy.id)
+                    # If no attack is possible, move towards closest melee enemy to get into range
+                    else:
+                        if melee_enemies:
+                            closest_enemy = min(melee_enemies, key=lambda e: e.distance)
+                            dx = closest_enemy.position[0]
+                            dy = closest_enemy.position[1]
+
+                            # Determine the cardinal direction to move closer
+                            abs_dx = abs(dx)
+                            abs_dy = abs(dy)
+                            if abs_dx >= abs_dy:
+                                if dx > 0 and obs_data.can_move.get('move_east', False):
+                                    return move_east()
+                                elif dx < 0 and obs_data.can_move.get('move_west', False):
+                                    return move_west()
+                                # fallback y movement
+                                if dy > 0 and obs_data.can_move.get('move_north', False):
+                                    return move_north()
+                                elif dy < 0 and obs_data.can_move.get('move_south', False):
+                                    return move_south()
+                            else:
+                                if dy > 0 and obs_data.can_move.get('move_north', False):
+                                    return move_north()
+                                elif dy < 0 and obs_data.can_move.get('move_south', False):
+                                    return move_south()
+                                # fallback x movement
+                                if dx > 0 and obs_data.can_move.get('move_east', False):
+                                    return move_east()
+                                elif dx < 0 and obs_data.can_move.get('move_west', False):
+                                    return move_west()
+            else:
+                # No melee allies - move towards the closest ally to aggregate
+                if obs_data.allies:
+                    center_x = sum(ally.position[0] for ally in obs_data.allies) / len(obs_data.allies)
+                    center_y = sum(ally.position[1] for ally in obs_data.allies) / len(obs_data.allies)
+                    dist_to_ally_center = math.hypot(center_x, center_y)
+                    if dist_to_ally_center > 0.05:
+                        dx = center_x
+                        dy = center_y
+                        abs_dx = abs(dx)
+                        abs_dy = abs(dy)
+                        if abs_dx >= abs_dy:
+                            if dx > 0 and obs_data.can_move.get('move_east', False):
+                                return move_east()
+                            elif dx < 0 and obs_data.can_move.get('move_west', False):
+                                return move_west()
+                            if dy > 0 and obs_data.can_move.get('move_north', False):
+                                return move_north()
+                            elif dy < 0 and obs_data.can_move.get('move_south', False):
+                                return move_south()
+                        else:
+                            if dy > 0 and obs_data.can_move.get('move_north', False):
+                                return move_north()
+                            elif dy < 0 and obs_data.can_move.get('move_south', False):
+                                return move_south()
+                            if dx > 0 and obs_data.can_move.get('move_east', False):
+                                return move_east()
+                            elif dx < 0 and obs_data.can_move.get('move_west', False):
+                                return move_west()
+
+                # No allies or cannot find better move, fallback to no-op (stop)
+                return stop()
+
+        else:
+            # Non-melee units fallback to existing default action logic (since only zealot is controlled here for melee)
+            # But, per task, our focus is melee, so fallback to stop to avoid unintended action here
+            return stop()
+        
+    else:
+        # No enemies: simply move to center of melee allies if possible for formation
+        melee_allies = [ally for ally in obs_data.allies if ally.unit_type and ally.unit_type.lower() in melee_ally_types]
+        if melee_allies:
+            center_x = sum(ally.position[0] for ally in melee_allies) / len(melee_allies)
+            center_y = sum(ally.position[1] for ally in melee_allies) / len(melee_allies)
+            dist = math.hypot(center_x, center_y)
+            if dist > 0.05:
+                dx = center_x
+                dy = center_y
+                abs_dx = abs(dx)
+                abs_dy = abs(dy)
+                if abs_dx >= abs_dy:
+                    if dx > 0 and obs_data.can_move.get('move_east', False):
+                        return move_east()
+                    elif dx < 0 and obs_data.can_move.get('move_west', False):
+                        return move_west()
+                    if dy > 0 and obs_data.can_move.get('move_north', False):
+                        return move_north()
+                    elif dy < 0 and obs_data.can_move.get('move_south', False):
+                        return move_south()
+                else:
+                    if dy > 0 and obs_data.can_move.get('move_north', False):
+                        return move_north()
+                    elif dy < 0 and obs_data.can_move.get('move_south', False):
+                        return move_south()
+                    if dx > 0 and obs_data.can_move.get('move_east', False):
+                        return move_east()
+                    elif dx < 0 and obs_data.can_move.get('move_west', False):
+                        return move_west()
+        # If no melee allies or already centered, stop
+        return stop()
+```
+
+##Replaced_name##:
+zealot_melee_center_formation_engage_on_advantage
+
+##Updated_docstring##:
+Implement a melee unit group formation and engagement maneuver optimized for zealot units in protoss_5_vs_5. This control logic prioritizes movement towards the center of nearby melee allies to maintain a strong frontline formation. Engagement with enemy melee units is initiated only when the allied melee count within 2 units is equal or greater than the enemy melee count, thereby minimizing exposure of isolated melee units and maximizing group combat effectiveness. Movement decisions are based on simple cardinal directions to approach the melee group center or advance toward enemies while maintaining formation cohesion. If no enemies are present, the unit dynamically moves towards the melee ally center for group cohesion.
+2025-11-18 21:38:59,300 - INFO - Token Usage: {'prompt_tokens': 10325, 'completion_tokens': 2060, 'total_tokens': 12385, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:38:59,300 - INFO - ================================================================================
+2025-11-18 21:39:17,224 - INFO - ================================================================================
+2025-11-18 21:39:17,224 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:39:17,224 - INFO - Response: ##Skill_generation##:
+```python
+def control_logic():
+    import math
+    # Extract useful variables from obs_data for readability
+    own_type = obs_data.own_unit_type.lower()
+    valid_actions = obs_data.available_actions
+
+    # Helper action wrappers:
+    def stop():
+        return stop()
+
+    def attack(target_id):
+        return attack(target_id)
+
+    def move_in_direction(direction):
+        if direction == "north" and obs_data.can_move.get("North", False) and ('move_north' in obs_data.can_move or True):
+            return move_north()
+        elif direction == "south" and obs_data.can_move.get("South", False) and ('move_south' in obs_data.can_move or True):
+            return move_south()
+        elif direction == "east" and obs_data.can_move.get("East", False) and ('move_east' in obs_data.can_move or True):
+            return move_east()
+        elif direction == "west" and obs_data.can_move.get("West", False) and ('move_west' in obs_data.can_move or True):
+            return move_west()
+        return None
+
+    # For stalker ranged kiting and focus firing behind melee zealots
+    if own_type == 'stalker':
+        attack_actions = [a for a in valid_actions if a >= 6]
+        # Gather melee allies (particularly zealots)
+        melee_allies = [ally for ally in obs_data.allies if ally.unit_type and ally.unit_type.lower() == 'zealot']
+
+        # Detect enemy melee units within 4 units range (normalized by own_sight_range)
+        melee_enemies_in_range = [enemy for enemy in obs_data.enemies
+                                  if enemy.unit_type and enemy.unit_type.lower() == 'zealot' and enemy.distance <= 4 / obs_data.own_sight_range]
+
+        # If enemy melee units are near and melee allies present: kite and position behind zealots
+        if len(melee_enemies_in_range) > 0 and len(melee_allies) > 0:
+            # Compute center position of melee allies to hold frontline
+            center_x = sum(ally.position[0] for ally in melee_allies) / len(melee_allies)
+            center_y = sum(ally.position[1] for ally in melee_allies) / len(melee_allies)
+
+            # Compute vector away from closest melee enemy to kite properly
+            closest_melee_enemy = min(melee_enemies_in_range, key=lambda e: e.distance)
+            # Vector from enemy to melee allies center (direction to kite towards)
+            vec_x = center_x - closest_melee_enemy.position[0]
+            vec_y = center_y - closest_melee_enemy.position[1]
+            vec_len = (vec_x ** 2 + vec_y ** 2) ** 0.5
+            if vec_len > 0:
+                vec_x /= vec_len
+                vec_y /= vec_len
+
+            # Desired kiting position: slightly behind melee allies away from melee threat
+            kite_x = center_x + vec_x * 1.0  # 1.0 unit offset behind melee allies
+            kite_y = center_y + vec_y * 1.0
+
+            # Calculate distance to kite position
+            dist_to_kite = (kite_x ** 2 + kite_y ** 2) ** 0.5
+
+            # If position difference big enough, move to kite position
+            if dist_to_kite > 0.05:
+                # Determine cardinal direction(s) to move toward kite position relative to origin (own relative pos is (0,0))
+                move_options = []
+                if kite_y > 0.05 and obs_data.can_move.get("North", False):
+                    move_options.append("north")
+                elif kite_y < -0.05 and obs_data.can_move.get("South", False):
+                    move_options.append("south")
+                if kite_x > 0.05 and obs_data.can_move.get("East", False):
+                    move_options.append("east")
+                elif kite_x < -0.05 and obs_data.can_move.get("West", False):
+                    move_options.append("west")
+
+                # Move prioritizing vertical direction first (to keep formation)
+                # Try all available directions that bring closer to kite position
+                for dir_try in ("north", "south", "east", "west"):
+                    if dir_try in move_options:
+                        move_action = move_in_direction(dir_try)
+                        if move_action is not None:
+                            return move_action
+
+            # Focus fire targets shared with 2+ allies if present
+            # Count how many allies attack each enemy
+            target_attack_count = {}
+            for ally in obs_data.allies:
+                if ally.last_action is not None and ally.last_action >= 6:
+                    tgt_id = ally.last_action - 6
+                    if tgt_id not in target_attack_count:
+                        target_attack_count[tgt_id] = 0
+                    target_attack_count[tgt_id] += 1
+
+            # Find enemies attacked by 2 or more allies
+            focus_fire_targets = [enemy for enemy in obs_data.enemies if enemy.id in target_attack_count and target_attack_count[enemy.id] >= 2]
+
+            # If no focus fire target, fallback: select closest enemy in shoot range
+            shoot_range_rel = obs_data.own_shoot_range / obs_data.own_sight_range
+            attackable_enemies = [enemy for enemy in obs_data.enemies if enemy.distance <= shoot_range_rel and enemy.can_attack]
+
+            target_to_attack = None
+            # Prefer focus fire targets in range, else closest attackable enemy
+            focus_fire_targets_in_range = [enemy for enemy in focus_fire_targets if enemy.distance <= shoot_range_rel]
+            if focus_fire_targets_in_range:
+                # Among these, highest priority target by distance then id
+                target_to_attack = min(focus_fire_targets_in_range, key=lambda e: (e.distance, e.id))
+            elif attackable_enemies:
+                target_to_attack = min(attackable_enemies, key=lambda e: (e.distance, e.id))
+            else:
+                # If no one to attack in range, move towards highest priority enemy (lowest distance for stalker) to maintain pressure
+                if obs_data.enemies:
+                    target_to_attack = min(obs_data.enemies, key=lambda e: e.distance)
+
+            # Attack if possible
+            if target_to_attack and target_to_attack.can_attack:
+                action_id = 6 + target_to_attack.id
+                if action_id in valid_actions:
+                    return attack(target_to_attack.id)
+
+            # Otherwise, move toward kite position or fallback toward melee allies center to maintain formation
+            # If kite_x, kite_y defined and dist_to_kite significant, move perform move above
+            if dist_to_kite > 0.05:
+                # Defensive fallback
+                # If kite position move was tried but not returned, just do stop
+                return stop()
+            else:
+                # Move to melee allies center if not already there (close distance)
+                dist_to_center = ((center_x) ** 2 + (center_y) ** 2) ** 0.5
+                if dist_to_center > 0.05:
+                    # Compute direction to move
+                    move_options = []
+                    if center_y > 0.05 and obs_data.can_move.get("North", False):
+                        move_options.append("north")
+                    elif center_y < -0.05 and obs_data.can_move.get("South", False):
+                        move_options.append("south")
+                    if center_x > 0.05 and obs_data.can_move.get("East", False):
+                        move_options.append("east")
+                    elif center_x < -0.05 and obs_data.can_move.get("West", False):
+                        move_options.append("west")
+
+                    for dir_try in ("north", "south", "east", "west"):
+                        if dir_try in move_options:
+                            move_action = move_in_direction(dir_try)
+                            if move_action is not None:
+                                return move_action
+
+                # If fully aligned and no attack, stop and wait
+                return stop()
+
+        # Else normal stalker ranged logic from current script when no melee threat or no zealots to support behind
+        else:
+            # Fallback: attack closest enemy in shoot range or move toward enemies to pressure
+            shoot_range_rel = obs_data.own_shoot_range / obs_data.own_sight_range
+            attackable_enemies = [enemy for enemy in obs_data.enemies if enemy.distance <= shoot_range_rel and enemy.can_attack]
+            if attackable_enemies:
+                # Attack closest enemy
+                target = min(attackable_enemies, key=lambda e: e.distance)
+                action_id = 6 + target.id
+                if action_id in valid_actions:
+                    return attack(target.id)
+            else:
+                # Move toward closest enemy or stop if none
+                if obs_data.enemies:
+                    closest_enemy = min(obs_data.enemies, key=lambda e: e.distance)
+                    # Determine cardinal move direction towards closest enemy relative position
+                    dx, dy = closest_enemy.position[0], closest_enemy.position[1]
+                    moves = []
+                    if dy > 0.05 and obs_data.can_move.get("North", False):
+                        moves.append("north")
+                    elif dy < -0.05 and obs_data.can_move.get("South", False):
+                        moves.append("south")
+                    if dx > 0.05 and obs_data.can_move.get("East", False):
+                        moves.append("east")
+                    elif dx < -0.05 and obs_data.can_move.get("West", False):
+                        moves.append("west")
+                    for dir_try in ("north", "south", "east", "west"):
+                        if dir_try in moves:
+                            move_action = move_in_direction(dir_try)
+                            if move_action is not None:
+                                return move_action
+                else:
+                    # No enemies and no melee threat, just stop
+                    return stop()
+    else:
+        # For other unit types, fallback to default no-op because current task focuses on stalker unit #2
+        return stop()
+```
+
+##Replaced_name##:
+stalker_kite_focus_behind_zealots
+
+##Updated_docstring##:
+"""
+Stalker Control Logic for 5v5 Protoss Scenario:
+- Implements kiting and focus-fire behavior when enemy melee units (Zealots) are detected within 4 units range.
+- If allied Zealots are present, positions the stalker behind them to hold the frontline, providing ranged support while avoiding direct melee engagement.
+- Prioritizes focus firing on targets shared by multiple allies, maximizing damage efficiency.
+- Moves stalker safely to maintain distance from enemy melee threats, kite away while staying grounded near melee allies.
+- If no melee enemy threat or supporting Zealots, falls back to standard ranged ranged combat by engaging closest enemies and pressuring with movement.
+- Restricts actions to atomic movement and attack commands suitable for stalker ranged micro.
+"""
+2025-11-18 21:39:17,224 - INFO - Token Usage: {'prompt_tokens': 10328, 'completion_tokens': 2284, 'total_tokens': 12612, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:39:17,224 - INFO - ================================================================================
+2025-11-18 21:39:30,780 - INFO - ================================================================================
+2025-11-18 21:39:30,780 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:39:30,780 - INFO - Response: ##Skill_generation##:
+```python
+def control_logic():
+    """
+    Melee zealot control logic with enhanced melee engagement positioning:
+        - When enemies are visible but out of attack range, move closer while flanking
+          using the relative positioning of allied melee units within 0.2 units for formation cohesion.
+        - Ensures better closing distance to enable attacks while maintaining group cohesion.
+        - Prioritizes moving toward enemy cluster centers with positional offset for flanking.
+        - Respects available movement directions and avoids isolated positioning.
+    """
+    import math
+
+    if obs_data.own_unit_type.lower() in ['zealot', 'zergling', 'baneling']:
+        attack_actions = [a for a in obs_data.available_actions if a >= 6]
+
+        if obs_data.enemies:
+            enemy_in_attack_range = [enemy for enemy in obs_data.enemies if enemy.distance <= obs_data.own_shoot_range / obs_data.own_sight_range and enemy.can_attack]
+            enemy_out_of_range = [enemy for enemy in obs_data.enemies if enemy.distance > obs_data.own_shoot_range / obs_data.own_sight_range]
+
+            # If enemies in attack range, attack best target
+            if enemy_in_attack_range:
+                # Choose best target among enemies in range using score_target
+                target_scores = {enemy.id: score_target(enemy) for enemy in enemy_in_attack_range}
+                best_target_id = max(target_scores, key=target_scores.get)
+                if best_target_id + 6 in attack_actions:
+                    return attack(best_target_id)
+
+            # Else if enemies visible but out of attack range
+            elif enemy_out_of_range:
+                # Focus on melee allies within 0.2 units for positioning
+                melee_allies = [ally for ally in obs_data.allies if ally.unit_type.lower() in ['zealot', 'zergling', 'baneling'] and ally.distance <= 0.2]
+
+                # Find enemy cluster center (average position of enemies)
+                enemy_positions = [enemy.position for enemy in obs_data.enemies if enemy.position is not None]
+                if not enemy_positions:
+                    return stop()
+
+                avg_enemy_x = sum(pos[0] for pos in enemy_positions) / len(enemy_positions)
+                avg_enemy_y = sum(pos[1] for pos in enemy_positions) / len(enemy_positions)
+
+                # Calculate vector toward enemy cluster center from own position (which is 0,0 relat coordinate)
+                vector_to_enemy = (avg_enemy_x, avg_enemy_y)
+                dist_to_enemy = math.hypot(avg_enemy_x, avg_enemy_y)
+                if dist_to_enemy == 0:
+                    unit_vec_to_enemy = (0, 0)
+                else:
+                    unit_vec_to_enemy = (avg_enemy_x / dist_to_enemy, avg_enemy_y / dist_to_enemy)
+
+                # Calculate flanking offset perpendicular to vector_to_enemy based on allied melee cluster
+                # Compute center of melee allies if any close allies defined
+                if melee_allies:
+                    mech_ally_pos_x = sum(ally.position[0] for ally in melee_allies) / len(melee_allies)
+                    mech_ally_pos_y = sum(ally.position[1] for ally in melee_allies) / len(melee_allies)
+
+                    # Vector from enemy center to melee allies center
+                    vector_ally_enemy = (mech_ally_pos_x - avg_enemy_x, mech_ally_pos_y - avg_enemy_y)
+
+                    # Perpendicular to vector_to_enemy
+                    perp_vec = (-unit_vec_to_enemy[1], unit_vec_to_enemy[0])
+
+                    # Determine side of ally cluster relative to enemy vector
+                    side = math.copysign(1, perp_vec[0] * vector_ally_enemy[0] + perp_vec[1] * vector_ally_enemy[1])
+
+                    flank_offset_magnitude = 0.1  # Small offset for flanking
+
+                    flank_offset = (side * perp_vec[0] * flank_offset_magnitude, side * perp_vec[1] * flank_offset_magnitude)
+                else:
+                    # No close melee allies, no flank offset
+                    flank_offset = (0, 0)
+
+                # Desired new position: move closer to enemy center minus a small backward offset (attack range margin)
+                move_dist = min(dist_to_enemy - (obs_data.own_shoot_range / obs_data.own_sight_range) * 0.95, 0.25)
+                if move_dist < 0:
+                    move_dist = 0
+
+                target_x = unit_vec_to_enemy[0] * move_dist + flank_offset[0]
+                target_y = unit_vec_to_enemy[1] * move_dist + flank_offset[1]
+
+                # Determine move action among cardinal directions that best approaches target position
+                # Directions prioritized by closeness to vector to target_x, target_y
+                directions = []
+                if obs_data.can_move.get('move_north', False):
+                    directions.append(('move_north', 0, 1))
+                if obs_data.can_move.get('move_south', False):
+                    directions.append(('move_south', 0, -1))
+                if obs_data.can_move.get('move_east', False):
+                    directions.append(('move_east', 1, 0))
+                if obs_data.can_move.get('move_west', False):
+                    directions.append(('move_west', -1, 0))
+
+                # Select direction that aligns best with vector (target_x, target_y)
+                best_dir = None
+                best_dot = -float('inf')
+                for dir_name, dx, dy in directions:
+                    dot = dx * target_x + dy * target_y
+                    if dot > best_dot:
+                        best_dot = dot
+                        best_dir = dir_name
+
+                if best_dir:
+                    return {
+                        'move_north': move_north,
+                        'move_south': move_south,
+                        'move_east': move_east,
+                        'move_west': move_west,
+                    }[best_dir]()
+
+                else:
+                    # No movement possible (unlikely), stop as fallback
+                    return stop()
+
+            else:
+                # Enemies visible but within unclear conditions, default to stop
+                return stop()
+
+        else:
+            # No enemies visible: move toward melee allies if spread or idle
+            melee_allies = [ally for ally in obs_data.allies if ally.unit_type.lower() in ['zealot', 'zergling', 'baneling']]
+            if melee_allies:
+                center_x = sum(ally.position[0] for ally in melee_allies) / len(melee_allies)
+                center_y = sum(ally.position[1] for ally in melee_allies) / len(melee_allies)
+                dist_to_center = math.hypot(center_x, center_y)
+
+                if dist_to_center > 0.05:
+                    # Move towards center of melee allies
+                    directions = []
+                    if obs_data.can_move.get('move_north', False):
+                        directions.append(('move_north', 0, 1))
+                    if obs_data.can_move.get('move_south', False):
+                        directions.append(('move_south', 0, -1))
+                    if obs_data.can_move.get('move_east', False):
+                        directions.append(('move_east', 1, 0))
+                    if obs_data.can_move.get('move_west', False):
+                        directions.append(('move_west', -1, 0))
+
+                    best_dir = None
+                    best_dot = -float('inf')
+                    for dir_name, dx, dy in directions:
+                        dot = dx * center_x + dy * center_y
+                        if dot > best_dot:
+                            best_dot = dot
+                            best_dir = dir_name
+
+                    if best_dir:
+                        return {
+                            'move_north': move_north,
+                            'move_south': move_south,
+                            'move_east': move_east,
+                            'move_west': move_west,
+                        }[best_dir]()
+
+            # Else stop
+            return stop()
+
+    else:
+        # For other unit types, fallback default action
+        return stop()
+```
+
+##Replaced_name##:
+protoss_melee_engagement_flank_positioning
+
+##Updated_docstring##:
+Melee zealot control logic with enhanced engagement positioning to move closer and flank enemy units when they are visible but out of attack range. This logic prioritizes closing distance to targets while maintaining formation cohesion by considering allied melee units within 0.2 units. The unit moves tactically toward enemy cluster centers with a flanking offset derived from ally positioning, enabling more effective melee engagement without breaking formation.
+2025-11-18 21:39:30,780 - INFO - Token Usage: {'prompt_tokens': 10672, 'completion_tokens': 1806, 'total_tokens': 12478, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:39:30,780 - INFO - ================================================================================
+2025-11-18 21:39:48,487 - INFO - ================================================================================
+2025-11-18 21:39:48,487 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:39:48,487 - INFO - Response: ##Reasoning##:
+1. The current task is to adjust focus_fire_weight to prioritize enemy Stalkers by 1.5× due to their high threat and immediate attackability with nearby allies providing support.
+2. Among the given skills, "stalker_focus_fire_priority_attackable_stalkers(obs)" explicitly states it enhances target scoring to prioritize attackable enemy Stalkers by 1.5× when supported by nearby allies, which perfectly matches the current task.
+3. This skill is part of the provided skill set.
+4. This skill does not contain undefined functions or variables; it is properly defined.
+5. It aligns with the strategic situation analysis that recommends aggressive ranged engagement focusing on enemy stalkers with support from allies.
+6. The current game situation involves an attackable enemy stalker within shooting range and nearby allies, making this skill appropriate.
+7. The region of interest is enemy #4 stalker which is attackable and prime target; thus, the skill focusing on prioritizing attackable stalkers is suitable.
+8. It aligns well with the tactical recommendations of focus fire and maximizing combat efficiency.
+9. Using this skill enables immediate engagement with the enemy stalker, fulfilling the tactical requirement to quickly engage in combat.
+10. We do not have information about the last skill executed being the same; assuming no repetition issue.
+11. The skill is in the required Python code format with required keyword parameter obs='current'.
+12. It perfectly aligns with the current task description and supports ally tasks by reinforcing focus fire on the high-threat enemy stalker.
+
+##Skills##:
+```python
+stalker_focus_fire_priority_attackable_stalkers(obs='current')
+```
+2025-11-18 21:39:48,487 - INFO - Token Usage: {'prompt_tokens': 3154, 'completion_tokens': 338, 'total_tokens': 3492, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:39:48,487 - INFO - ================================================================================
+2025-11-18 21:39:48,490 - INFO - ================================================================================
+2025-11-18 21:39:48,490 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:39:48,490 - INFO - Response: ##Reasoning##:
+1. The current task is to implement a melee unit group formation maneuver prioritizing movement to the center of melee allies when available and initiate engagement only when allied melee count is equal or greater than enemy melee count within 2 units.
+2. The skill "race_protoss_zealot_navi_A_star_score_threat_weighting_default_center(obs)" is specifically designed for zealot control, optimized for Protoss melee combat, and supports scoring with A* pathfinding towards a melee ally center. This matches the current task well.
+3. This skill is present in the provided skill set.
+4. The skill does not appear to have undefined functions or variables—it is a predefined function expecting the observation.
+5. The skill aligns well with the current strategic situation analysis of aggressive coordinated melee movement and engagement.
+6. The current game situation shows the unit (zealot) is full health, with enemies outside melee range, allies close by and idle—thus prioritizing movement to the ally melee center before engagement fits perfectly.
+7. The region of interest is southeast, which is consistent with a central formation and movement towards enemy units.
+8. The chosen skill supports tactical movement and threat-weighted positioning, enabling close formation and engagement when conditions are met.
+9. No information about previously executed skills is provided, so no conflict exists in repeating this skill.
+10. The skill format matches Python function call with obs parameter.
+11. This skill corresponds directly to the current task and complements allied agents’ tasks focusing on formation, melee engagement, and target prioritization.
+
+##Skills##:
+```python
+race_protoss_zealot_navi_A_star_score_threat_weighting_default_center(obs='current')
+```
+2025-11-18 21:39:48,490 - INFO - Token Usage: {'prompt_tokens': 3000, 'completion_tokens': 349, 'total_tokens': 3349, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:39:48,490 - INFO - ================================================================================
+2025-11-18 21:39:48,521 - INFO - ================================================================================
+2025-11-18 21:39:48,521 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:39:48,521 - INFO - Response: ##Skill_generation##:
+```python
+def control_logic():
+    import math
+    # Medivac units control logic
+    if obs_data.own_unit_type.lower() == 'medivac':
+        attack_actions = [a for a in obs_data.available_actions if a >= 6]
+        # If there are allies
+        if obs_data.allies:
+            lowest_health_ally = min(obs_data.allies, key=lambda x: x.health)
+            # If there are both allies and enemies
+            if obs_data.enemies:
+                enemy_in_range = [enemy for enemy in obs_data.enemies if enemy.distance < 1]
+                melee_ally = [ally for ally in obs_data.allies if ally.unit_type.lower() in ['zealot', 'zergling', 'baneling']]
+                if melee_ally:
+                    # Move to center of melee allies
+                    ally_x = sum(ally.position[0] for ally in melee_ally) / len(melee_ally)
+                    ally_y = sum(ally.position[1] for ally in melee_ally) / len(melee_ally)
+                else:
+                    ally_x = sum(ally.position[0] for ally in obs_data.allies) / len(obs_data.allies)
+                    ally_y = sum(ally.position[1] for ally in obs_data.allies) / len(obs_data.allies)
+                if len(enemy_in_range) > 0:
+                    enemy_center = (sum(e.position[0] for e in enemy_in_range) / len(enemy_in_range),
+                                    sum(e.position[1] for e in enemy_in_range) / len(enemy_in_range))
+                else:
+                    enemy_center = (sum(e.position[0] for e in obs_data.enemies) / len(obs_data.enemies),
+                                    sum(e.position[1] for e in obs_data.enemies) / len(obs_data.enemies))
+                dx = ally_x - enemy_center[0]
+                dy = ally_y - enemy_center[1]
+                distance = (dx ** 2 + dy ** 2) ** 0.5
+                safe_x = ally_x + (dx / abs(dx)) * 2 / obs_data.own_sight_range if dx != 0 else ally_x
+                safe_y = ally_y + (dy / abs(dy)) * 2 / obs_data.own_sight_range if dy != 0 else ally_y
+                criterion = 5 / obs_data.own_sight_range
+                if obs_data.last_action >= 6 or len(attack_actions) == 0:
+                    target_angle = math.atan2(enemy_center[1], enemy_center[0])
+                    safe_angle = math.atan2(ally_y, ally_x)
+                    angle_diff = abs(target_angle - safe_angle)
+                    if distance > criterion and (math.pi / 9 < angle_diff < 17 * math.pi / 9):
+                        path_action = find_path(obs_data, safe_x, safe_y)
+                        if path_action:
+                            return path_action
+            target_scores = {ally.id: score_target(ally) for ally in obs_data.allies}
+            max_score = max(target_scores.values())
+            max_score_target_ids = [target_id for target_id, score in target_scores.items() if score == max_score]
+            max_score_targets = [ally for ally in obs_data.allies if ally.id in max_score_target_ids]
+            closest_ally = min(obs_data.allies, key=lambda x: x.distance)
+            if len(max_score_targets) > 1:
+                best_target = min(max_score_targets, key=lambda x: x.distance)
+            else:
+                best_target = max_score_targets[0]
+            if (best_target.id + 6) in obs_data.available_actions and 0 < best_target.health < 0.9:
+                return heal(best_target.id)
+            elif (closest_ally.id + 6) in obs_data.available_actions and 0 < closest_ally.health < 0.9:
+                return heal(closest_ally.id)
+            elif (lowest_health_ally.id + 6) in obs_data.available_actions and 0 < lowest_health_ally.health < 0.9:
+                return heal(lowest_health_ally.id)
+            else:
+                dx = best_target.position[0]
+                dy = best_target.position[1]
+                path_action = find_path(obs_data, dx, dy, target_type=best_target.unit_type.lower())
+                if path_action:
+                    return path_action
+        else:
+            if obs_data.enemies:
+                enemy_x = sum(e.position[0] for e in obs_data.enemies) / len(obs_data.enemies)
+                enemy_y = sum(e.position[1] for e in obs_data.enemies) / len(obs_data.enemies)
+                target_x = -enemy_x
+                target_y = -enemy_y
+                g_x = target_x * obs_data.own_sight_range + (obs_data.own_position[0] * 32)
+                g_y = target_y * obs_data.own_sight_range + (obs_data.own_position[1] * 32)
+                if not (0 <= g_x <= 32 and 0 <= g_y <= 32):
+                    target_x = (0.5 - obs_data.own_position[0]) * 32 / obs_data.own_sight_range
+                    target_y = (0.5 - obs_data.own_position[1]) * 32 / obs_data.own_sight_range
+                path_action = find_path(obs_data, target_x, target_y)
+                if path_action:
+                    return path_action
+    # Melee units control logic
+    elif obs_data.own_unit_type.lower() in ['zealot', 'zergling', 'baneling']:
+        if obs_data.enemies:
+            enemy_in_range = [enemy for enemy in obs_data.enemies if enemy.distance < 1]
+            attack_actions = [a for a in obs_data.available_actions if a >= 6]
+            if len(enemy_in_range) > 0:
+                enemy_center = (sum(e.position[0] for e in enemy_in_range) / len(enemy_in_range),
+                                sum(e.position[1] for e in enemy_in_range) / len(enemy_in_range))
+            else:
+                enemy_center = (sum(e.position[0] for e in obs_data.enemies) / len(obs_data.enemies),
+                                sum(e.position[1] for e in obs_data.enemies) / len(obs_data.enemies))
+            if obs_data.allies:
+                melee_ally = [ally for ally in obs_data.allies if ally.unit_type.lower() in ['zealot', 'zergling', 'baneling']]
+                if melee_ally:
+                    ally_x = sum(ally.position[0] for ally in melee_ally) / len(melee_ally) / 2
+                    ally_y = sum(ally.position[1] for ally in melee_ally) / len(melee_ally) / 2
+                    safe_x = ally_x
+                    safe_y = ally_y
+                    distance = (safe_x ** 2 + safe_y ** 2) ** 0.5
+                    criterion = 2 / obs_data.own_sight_range
+                    if len(attack_actions) == 0 or distance > 0.5:
+                        target_angle = math.atan2(enemy_center[1], enemy_center[0])
+                        safe_angle = math.atan2(ally_y, ally_x)
+                        angle_diff = abs(target_angle - safe_angle)
+                        if distance > criterion and (math.pi / 9 < angle_diff < 17 * math.pi / 9 or distance > 0.5):
+                            path_action = find_path(obs_data, safe_x, safe_y)
+                            if path_action:
+                                return path_action
+            enemy_clusters = {}
+            cluster_centers = {}
+            for enemy in obs_data.enemies:
+                nearby_enemies = []
+                center_x, center_y = enemy.position[0], enemy.position[1]
+                cluster_radius = 0.3 if obs_data.own_unit_type.lower() == 'baneling' else 0.2
+                for other in obs_data.enemies:
+                    distance = ((other.position[0] - enemy.position[0]) ** 2 +
+                                (other.position[1] - enemy.position[1]) ** 2) ** 0.5
+                    if distance <= cluster_radius:
+                        nearby_enemies.append(other)
+                        center_x += other.position[0]
+                        center_y += other.position[1]
+                if nearby_enemies:
+                    center_x /= len(nearby_enemies)
+                    center_y /= len(nearby_enemies)
+                enemy_clusters[enemy.id] = len(nearby_enemies)
+                cluster_centers[enemy.id] = (center_x, center_y)
+            target_scores = {}
+            for enemy in obs_data.enemies:
+                base_score = score_target(enemy)
+                if obs_data.own_unit_type.lower() == 'baneling':
+                    cluster_bonus = 1.5 ** enemy_clusters[enemy.id]
+                else:
+                    cluster_bonus = 1.2 ** enemy_clusters[enemy.id]
+                target_scores[enemy.id] = base_score + cluster_bonus
+            max_score = max(target_scores.values())
+            max_score_targets = [enemy for enemy in obs_data.enemies if target_scores[enemy.id] >= max_score]
+            if len(max_score_targets) > 1:
+                best_target = min(max_score_targets, key=lambda x: x.distance)
+            else:
+                best_target = max_score_targets[0]
+            if best_target.can_attack:
+                return attack(best_target.id)
+            else:
+                dx = best_target.position[0]
+                dy = best_target.position[1]
+                path_action = find_path(obs_data, dx, dy, target_type=best_target.unit_type.lower())
+                if path_action:
+                    return path_action
+                elif attack_actions:
+                    attackable_enemies = [enemy for enemy in obs_data.enemies if enemy.can_attack]
+                    if obs_data.last_action in attack_actions:
+                        return obs_data.last_action
+                    if attackable_enemies:
+                        return attack(min(attackable_enemies, key=lambda e: e.distance).id)
+                    return random.choice(attack_actions)
+        else:
+            if obs_data.allies:
+                melee_allies = [ally for ally in obs_data.allies if ally.unit_type.lower() in ['zealot', 'zergling', 'baneling']]
+                if melee_allies:
+                    spacing = 0.1 if obs_data.own_unit_type.lower() == 'baneling' else 0.05
+                    center_x = sum(ally.position[0] for ally in melee_allies) / len(melee_allies)
+                    center_y = sum(ally.position[1] for ally in melee_allies) / len(melee_allies)
+                    max_spread = max(((ally.position[0] - center_x) ** 2 + (ally.position[1] - center_y) ** 2) ** 0.5 for ally in melee_allies)
+                    own_distance = (center_x ** 2 + center_y ** 2) ** 0.5
+                    if own_distance > spacing or max_spread > 0.1:
+                        adjusted_x = center_x * 0.85
+                        adjusted_y = center_y * 0.85
+                        path_action = find_path(obs_data, adjusted_x, adjusted_y)
+                        if path_action:
+                            return path_action
+                else:
+                    ally_x = sum(ally.position[0] for ally in obs_data.allies) / len(obs_data.allies)
+                    ally_y = sum(ally.position[1] for ally in obs_data.allies) / len(obs_data.allies)
+                    distance = (ally_x ** 2 + ally_y ** 2) ** 0.5
+                    if distance > 0.05:
+                        dx = ally_x
+                        dy = ally_y
+                        path_action = find_path(obs_data, dx, dy)
+                        if path_action:
+                            return path_action
+    # Ranged units control logic
+    else:
+        attack_actions = [a for a in obs_data.available_actions if a >= 6]
+        if obs_data.enemies:
+            enemy_in_range = [enemy for enemy in obs_data.enemies if enemy.distance < 1]
+            if len(enemy_in_range) > 0:
+                enemy_center = (sum(e.position[0] for e in enemy_in_range) / len(enemy_in_range),
+                                sum(e.position[1] for e in enemy_in_range) / len(enemy_in_range))
+            else:
+                enemy_center = (sum(e.position[0] for e in obs_data.enemies) / len(obs_data.enemies),
+                                sum(e.position[1] for e in obs_data.enemies) / len(obs_data.enemies))
+            if obs_data.allies:
+                melee_ally = [ally for ally in obs_data.allies if ally.unit_type.lower() in ['zealot', 'zergling', 'baneling']]
+                melee_enemy = [enemy for enemy in enemy_in_range if enemy.unit_type.lower() in ['zealot', 'zergling', 'baneling']]
+                if melee_ally:
+                    ally_x = sum(ally.position[0] for ally in melee_ally) / len(melee_ally)
+                    ally_y = sum(ally.position[1] for ally in melee_ally) / len(melee_ally)
+                else:
+                    ally_x = sum(ally.position[0] for ally in obs_data.allies) / len(obs_data.allies) / 2
+                    ally_y = sum(ally.position[1] for ally in obs_data.allies) / len(obs_data.allies) / 2
+                dx = ally_x - enemy_center[0]
+                dy = ally_y - enemy_center[1]
+                safe_x = ally_x
+                safe_y = ally_y
+                melee_threaten = False
+                if melee_enemy:
+                    closest_melee_enemy = min(melee_enemy, key=lambda x: x.distance)
+                    if closest_melee_enemy.distance <= 4 / obs_data.own_sight_range:
+                        melee_threaten = True
+                        dx = safe_x - closest_melee_enemy.position[0]
+                        dy = safe_y - closest_melee_enemy.position[1]
+                        safe_x = safe_x + (dx / abs(dx)) * 1 / obs_data.own_sight_range if dx != 0 else safe_x
+                        safe_y = safe_y + (dy / abs(dy)) * 1 / obs_data.own_sight_range if dy != 0 else safe_y
+                multiplier_stalker = 1.5
+                multiplier_zealot = 1.3
+                target_scores = {}
+                for enemy in obs_data.enemies:
+                    base_priority = 30.0  # default priority for stalker
+                    if enemy.unit_type.lower() == 'stalker':
+                        base_priority = 30.0 * multiplier_stalker
+                    elif enemy.unit_type.lower() == 'zealot':
+                        base_priority = 45.0 * multiplier_zealot
+                    else:
+                        # Fallback to original scaling if needed
+                        base_priority = 30.0
+                    # Basic scoring calculation
+                    distance_factor = max((1 - enemy.distance) + 1, 0.5)
+                    score = base_priority * distance_factor
+                    target_scores[enemy.id] = score
+                distance = (safe_x ** 2 + safe_y ** 2) ** 0.5
+                criterion = 4 / obs_data.own_sight_range
+                if obs_data.last_action >= 6 or len(attack_actions) == 0 or distance > 0.9:
+                    target_angle = math.atan2(enemy_center[1], enemy_center[0])
+                    safe_angle = math.atan2(ally_y, ally_x)
+                    angle_diff = abs(target_angle - safe_angle)
+                    if distance > criterion and ((math.pi / 9 < angle_diff < 17 * math.pi / 9) or melee_threaten or distance > 0.9):
+                        path_action = find_path(obs_data, safe_x, safe_y)
+                        if path_action:
+                            return path_action
+                target_counts = {}
+                for ally in obs_data.allies:
+                    if ally.last_action >= 6:
+                        target_id = ally.last_action - 6
+                        target_counts[target_id] = target_counts.get(target_id, 0) + 1
+                enemy_safe_distance = {enemy.id: ((enemy.position[0] - safe_x) ** 2 + (enemy.position[1] - safe_y) ** 2) ** 0.5 for enemy in obs_data.enemies}
+                for target_id, count in target_counts.items():
+                    if target_id in target_scores:
+                        target_scores[target_id] += count * 0.5
+                for target_id, scores in target_scores.items():
+                    target_scores[target_id] = scores * (1 - enemy_safe_distance[target_id] * 0.3)
+                best_target_id = max(target_scores.items(), key=lambda x: x[1])[0]
+                best_target = next(enemy for enemy in obs_data.enemies if enemy.id == best_target_id)
+                if best_target.can_attack:
+                    return attack(best_target_id)
+                else:
+                    dx = best_target.position[0]
+                    dy = best_target.position[1]
+                    target_angle = math.atan2(dy, dx)
+                    safe_angle = math.atan2(ally_y, ally_x)
+                    angle_diff = abs(target_angle - safe_angle)
+                    if angle_diff < math.pi / 9 or angle_diff > 17 * math.pi / 9 or not melee_ally:
+                        if best_target.distance > obs_data.own_shoot_range / obs_data.own_sight_range:
+                            path_action = find_path(obs_data, dx, dy, target_type=best_target.unit_type.lower())
+                            if path_action:
+                                return path_action
+                    if attack_actions:
+                        if obs_data.last_action in attack_actions:
+                            return obs_data.last_action
+                        attackable_enemies = [enemy for enemy in obs_data.enemies if enemy.can_attack]
+                        closest_enemy = min(
+                            [enemy for enemy in attackable_enemies],
+                            key=lambda enemy: enemy.distance,
+                            default=None,
+                        )
+                        if closest_enemy and closest_enemy.can_attack:
+                            return attack(closest_enemy.id)
+                        return random.choice(attack_actions)
+                    else:
+                        if distance > criterion:
+                            path_action = find_path(obs_data, safe_x, safe_y)
+                            if path_action:
+                                return path_action
+        else:
+            if obs_data.allies:
+                melee_ally = [ally for ally in obs_data.allies if ally.unit_type.lower() in ['zealot', 'zergling', 'baneling']]
+                if melee_ally:
+                    melee_ally_x = sum(ally.position[0] for ally in melee_ally) / len(melee_ally)
+                    melee_ally_y = sum(ally.position[1] for ally in melee_ally) / len(melee_ally)
+                    dx = melee_ally_x
+                    dy = melee_ally_y
+                    distance = (dx ** 2 + dy ** 2) ** 0.5
+                    if distance > 0.05:
+                        path_action = find_path(obs_data, dx, dy)
+                        if path_action:
+                            return path_action
+                else:
+                   
+2025-11-18 21:39:48,521 - INFO - Token Usage: {'prompt_tokens': 10563, 'completion_tokens': 4096, 'total_tokens': 14659, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:39:48,521 - INFO - ================================================================================
+2025-11-18 21:40:12,550 - INFO - Running action planning for env 0
+2025-11-18 21:40:12,572 - INFO - ================================================================================
+2025-11-18 21:40:12,572 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:40:12,572 - INFO - Response: ##Reasoning##:
+1. The most suitable skill here should prioritize attackable enemy stalkers within shooting range to improve focus fire effectiveness, as the current task is to perform kiting and focus-fire formation behind zealots while dealing with enemy stalkers within shooting range.
+2. The skill "stalker_focus_fire_priority_attackable_stalkers" is present in the provided skill set.
+3. This skill requires only the observation string parameter "obs" which is properly defined and will be provided.
+4. The skill aligns well with the current strategic situation analysis by focusing fire on ranged threats (enemy stalkers) while maintaining formation behind melee units (zealots).
+5. The skill fits the current game situation since the player's stalker is in attack range of the enemy stalker #4.
+6. The skill is directly relevant since the region of interest is enemy stalker #4 who is within shooting range.
+7. The skill supports the tactic of focusing fire on priority ranged units while leveraging allied melee presence to hold frontline.
+8. This skill enables engagement by focusing on the nearest attackable enemy ranged units, supporting quick and efficient combat in coordination with allies.
+9. There is no previous skill indicated here, but even if the last skill was the same, the current situation requires continued focus fire on enemy stalkers within range.
+10. The skill is given in Python format with the required "obs" parameter included.
+11. It matches the task description which emphasizes kiting and focus fire on stalkers within shooting range behind melee lines, complementing ally tasks that prioritize stalkers and zealots with precise positioning and engagement rules.
+
+##Skills##:
+```python
+stalker_focus_fire_priority_attackable_stalkers(obs='current')
+```
+2025-11-18 21:40:12,572 - INFO - Token Usage: {'prompt_tokens': 3047, 'completion_tokens': 350, 'total_tokens': 3397, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:40:12,572 - INFO - ================================================================================
+2025-11-18 21:40:12,576 - INFO - ================================================================================
+2025-11-18 21:40:12,576 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:40:12,576 - INFO - Response: ##Reasoning##:
+1. The most suitable skill should be one optimized for zealot melee combat and capable of efficiently navigating to close the gap and flank enemy units, as the current task is implementing a melee engagement positioning rule to move closer to enemies while maintaining formation with allied melee units.
+2. The skill race_protoss_zealot_navi_A_star_score_threat_weighting_default_center(obs) fits this requirement because it is a zealot-specific control script optimized for Protoss melee combat.
+3. This skill is present in the provided skill set.
+4. The skill function and its naming indicate it uses A* pathfinding and threat weighting which aligns well with the strategic situation that requires good melee positioning and target prioritization.
+5. The current game situation places the enemy units just outside melee attack range with allies nearby; this skill is suitable to move zealot closer effectively.
+6. The region of interest is enemy #4 (a stalker, currently unattackable but close) which requires melee units to close the distance quickly, a capability that the chosen skill supports with its melee focus and A* pathfinding.
+7. The tactics recommend using melee positioning to close gaps while maintaining formation, which this zealot-specific navigation skill supports.
+8. This skill will facilitate quick, coordinated melee engagement and improve chances to flank enemies maintaining cohesion with allied melee units.
+9. There is no indication that this skill was the last executed skill, so no issue with repetition.
+10. The skill output requires obs='current', which is straightforward here.
+11. The task and ally tasks emphasize melee positioning and formation cohesion before attacking, precisely the behavior this zealot-specific A* threat weighting control logic will perform.
+
+##Skills##:
+```python
+race_protoss_zealot_navi_A_star_score_threat_weighting_default_center(obs='current')
+```
+2025-11-18 21:40:12,576 - INFO - Token Usage: {'prompt_tokens': 3349, 'completion_tokens': 375, 'total_tokens': 3724, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:40:12,576 - INFO - ================================================================================
+2025-11-18 21:40:19,541 - INFO - ================================================================================
+2025-11-18 21:40:19,541 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:40:19,541 - INFO - Response: ##Reasoning##:
+1. The current task is to adjust unit priorities to increase priority for enemy stalkers by 1.5× and zealots by 1.3× during engagement while implementing kiting focused on maintaining distance from the enemy melee zealot and concentrating fire on the enemy stalker.
+2. The skill "stalker_focus_fire_priority_attackable_stalkers(obs)" in the skill set specifically enhances target scoring to prioritize attackable enemy stalkers by 1.5× when supported by nearby allies, which aligns directly with the task to focus fire on stalkers.
+3. This skill is present in the provided skill set.
+4. There are no undefined functions or variables in this skill expression.
+5. The skill aligns well with the current strategy: focus fire on enemy stalkers (high ranged threat) supported by nearby allies, maintaining formation and positioning. It helps concentrating fire which is crucial in the current engagement.
+6. The stalker is in shooting range of both an enemy stalker and zealot; this skill promotes prioritizing the enemy stalker which is the primary ranged threat, consistent with the game situation.
+7. The region of interest is enemy #3 (the zealot), but the task emphasizes focusing fire on the enemy stalker (#4). The skill actually targets prioritizing stalkers which matches the current need to minimize ranged damage threat.
+8. It supports quick engagement and efficient target prioritization reinforcing cooperation with allies, especially ranged units.
+9. The last action was noop, so this skill is different.
+10. The skill is in the correct Python code format and expects the required parameter "obs='current'".
+11. It aligns with the current task to increase priority for enemy stalkers and supports the ally tasks regarding focus fire on stalkers to efficiently deal with ranged threats.
+
+##Skills##:
+```python
+stalker_focus_fire_priority_attackable_stalkers(obs='current')
+```
+2025-11-18 21:40:19,541 - INFO - Token Usage: {'prompt_tokens': 3159, 'completion_tokens': 389, 'total_tokens': 3548, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:40:19,541 - INFO - ================================================================================
+2025-11-18 21:40:19,548 - INFO - Action planning completed for env 0
+2025-11-18 21:40:19,549 - INFO - Executing skill for env 0
+2025-11-18 21:40:19,551 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:19,552 - INFO - Skill executed, action: 9
+2025-11-18 21:40:19,654 - INFO - Executing skill for env 0
+2025-11-18 21:40:19,655 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:19,659 - INFO - Skill executed, action: 2
+2025-11-18 21:40:19,763 - INFO - Executing skill for env 0
+2025-11-18 21:40:19,764 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:19,764 - INFO - Skill executed, action: 9
+2025-11-18 21:40:19,866 - INFO - Executing skill for env 0
+2025-11-18 21:40:19,868 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:19,868 - INFO - Skill executed, action: 9
+2025-11-18 21:40:19,976 - INFO - Executing skill for env 0
+2025-11-18 21:40:19,977 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:19,984 - INFO - Skill executed, action: 5
+2025-11-18 21:40:20,148 - INFO - Executing skill for env 0
+2025-11-18 21:40:20,149 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:20,149 - INFO - Skill executed, action: 9
+2025-11-18 21:40:20,324 - INFO - Executing skill for env 0
+2025-11-18 21:40:20,325 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:20,331 - INFO - Skill executed, action: 5
+2025-11-18 21:40:20,463 - INFO - Executing skill for env 0
+2025-11-18 21:40:20,464 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:20,464 - INFO - Skill executed, action: 9
+2025-11-18 21:40:20,656 - INFO - Executing skill for env 0
+2025-11-18 21:40:20,657 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:20,659 - INFO - Skill executed, action: 3
+2025-11-18 21:40:20,751 - INFO - Executing skill for env 0
+2025-11-18 21:40:20,751 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:20,752 - INFO - Skill executed, action: 9
+2025-11-18 21:40:20,878 - INFO - Executing skill for env 0
+2025-11-18 21:40:20,878 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:20,879 - INFO - Skill executed, action: 9
+2025-11-18 21:40:20,970 - INFO - Executing skill for env 0
+2025-11-18 21:40:20,971 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:20,972 - INFO - Skill executed, action: 9
+2025-11-18 21:40:21,080 - INFO - Executing skill for env 0
+2025-11-18 21:40:21,080 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:21,080 - INFO - Skill executed, action: 9
+2025-11-18 21:40:21,173 - INFO - Executing skill for env 0
+2025-11-18 21:40:21,174 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:21,174 - INFO - Skill executed, action: 9
+2025-11-18 21:40:21,294 - INFO - Executing skill for env 0
+2025-11-18 21:40:21,294 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:21,295 - INFO - Skill executed, action: 2
+2025-11-18 21:40:21,418 - INFO - Executing skill for env 0
+2025-11-18 21:40:21,419 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:21,419 - INFO - Skill executed, action: 7
+2025-11-18 21:40:21,522 - INFO - Executing skill for env 0
+2025-11-18 21:40:21,523 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:21,523 - INFO - Skill executed, action: 7
+2025-11-18 21:40:21,618 - INFO - Executing skill for env 0
+2025-11-18 21:40:21,618 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:21,620 - INFO - Skill executed, action: 2
+2025-11-18 21:40:21,714 - INFO - Executing skill for env 0
+2025-11-18 21:40:21,714 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:21,715 - INFO - Skill executed, action: 6
+2025-11-18 21:40:21,801 - INFO - Executing skill for env 0
+2025-11-18 21:40:21,801 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:21,802 - INFO - Skill executed, action: 6
+2025-11-18 21:40:21,890 - INFO - Executing skill for env 0
+2025-11-18 21:40:21,891 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:21,893 - INFO - Skill executed, action: 4
+2025-11-18 21:40:22,225 - INFO - Executing skill for env 0
+2025-11-18 21:40:22,226 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:22,226 - INFO - Skill executed, action: 6
+2025-11-18 21:40:22,315 - INFO - Executing skill for env 0
+2025-11-18 21:40:22,315 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:22,325 - INFO - Skill executed, action: 2
+2025-11-18 21:40:22,423 - INFO - Executing skill for env 0
+2025-11-18 21:40:22,424 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:22,424 - INFO - Skill executed, action: 6
+2025-11-18 21:40:22,840 - INFO - Executing skill for env 0
+2025-11-18 21:40:22,841 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:22,849 - INFO - Skill executed, action: 5
+2025-11-18 21:40:23,056 - INFO - Executing skill for env 0
+2025-11-18 21:40:23,056 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:23,057 - INFO - Skill executed, action: 6
+2025-11-18 21:40:23,147 - INFO - Executing skill for env 0
+2025-11-18 21:40:23,148 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:23,155 - INFO - Skill executed, action: 3
+2025-11-18 21:40:23,249 - INFO - Executing skill for env 0
+2025-11-18 21:40:23,249 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:23,250 - INFO - Skill executed, action: 7
+2025-11-18 21:40:23,347 - INFO - Executing skill for env 0
+2025-11-18 21:40:23,348 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:23,348 - INFO - Skill executed, action: 7
+2025-11-18 21:40:23,442 - INFO - Executing skill for env 0
+2025-11-18 21:40:23,443 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:23,443 - INFO - Skill executed, action: 7
+2025-11-18 21:40:23,535 - INFO - Executing skill for env 0
+2025-11-18 21:40:23,535 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:23,536 - INFO - Skill executed, action: 7
+2025-11-18 21:40:23,645 - INFO - Executing skill for env 0
+2025-11-18 21:40:23,645 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:23,646 - INFO - Skill executed, action: 7
+2025-11-18 21:40:23,949 - INFO - Executing skill for env 0
+2025-11-18 21:40:23,950 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:23,950 - INFO - Skill executed, action: 7
+2025-11-18 21:40:24,063 - INFO - Executing skill for env 0
+2025-11-18 21:40:24,063 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:24,064 - INFO - Skill executed, action: 7
+2025-11-18 21:40:24,158 - INFO - Executing skill for env 0
+2025-11-18 21:40:24,159 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:24,159 - INFO - Skill executed, action: 7
+2025-11-18 21:40:24,252 - INFO - Executing skill for env 0
+2025-11-18 21:40:24,253 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:24,253 - INFO - Skill executed, action: 7
+2025-11-18 21:40:24,348 - INFO - Executing skill for env 0
+2025-11-18 21:40:24,349 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:24,350 - INFO - Skill executed, action: 7
+2025-11-18 21:40:24,440 - INFO - Executing skill for env 0
+2025-11-18 21:40:24,440 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:24,441 - INFO - Skill executed, action: 8
+2025-11-18 21:40:24,531 - INFO - Executing skill for env 0
+2025-11-18 21:40:24,532 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:24,533 - INFO - Skill executed, action: 2
+2025-11-18 21:40:24,625 - INFO - Executing skill for env 0
+2025-11-18 21:40:24,625 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:40:24,625 - INFO - Skill executed, action: 8
+2025-11-18 21:40:24,713 - INFO - Running information gathering for env 0
+2025-11-18 21:40:31,921 - INFO - ================================================================================
+2025-11-18 21:40:31,921 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:40:31,921 - INFO - Response: ##Game_situation##:
+1. Unit ID is 1, unit type is stalker.
+2. Movement is available in all cardinal directions: North, South, East, and West; thus, no map borders restrict movement.
+3. Current health is 25% and shield is 0%.
+4. Visible enemy units:
+   - Enemy #2 (stalker), health 100%, shield 0%, relative direction East, within shooting range (attackable), last action unknown but likely holding position as no movement indicated.
+   - Enemy #4 (stalker), health 100%, shield 0%, relative direction Southeast, not within current shooting range (attack not available).
+5. Visible allies:
+   - Ally #0 (stalker), 77.5% health, 0% shield, South direction, last action attacking Enemy #2.
+   - Ally #2 (stalker), 10% health, 0% shield, South direction, last action attacking Enemy #2.
+   - Ally #3 (zealot), 100% health and shield, East direction, last action moving East.
+   - Ally #4 (zealot), 51% health, 0% shield, East direction, last action attacking Enemy #2.
+6. Your stalker is in optimal attack range of the enemy stalker (Enemy #2), with multiple allies nearby also attacking the same target, enabling effective focus fire.
+
+##Region_of_interest##:
+Enemy #2
+
+##Reasoning_of_region_of_interest##:
+1. Enemy #2 is an enemy stalker within attack range, representing an immediate and high-threat target.
+2. Your task is to prioritize enemy stalkers by increasing focus_fire_weight by 1.5×, which aligns directly with engaging Enemy #2.
+3. Multiple nearby allies are already attacking Enemy #2, suggesting coordinated focus fire to quickly eliminate this key threat.
+4. Engaging Enemy #2 maximizes damage efficiency while minimizing threat from melee enemies not yet within attack range.
+5. Remaining in position to attack Enemy #2 leverages your stalker's ranged advantage and supports your aggressive, coordinated ranged engagement strategy.
+2025-11-18 21:40:31,921 - INFO - Token Usage: {'prompt_tokens': 2609, 'completion_tokens': 438, 'total_tokens': 3047, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:40:31,921 - INFO - ================================================================================
+2025-11-18 21:40:32,632 - INFO - ================================================================================
+2025-11-18 21:40:32,632 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:40:32,632 - INFO - Response: ##Game_situation##:
+1. My unit_id is 2, and my unit type is a stalker.
+2. Movement is available in all cardinal directions: North, South, East, and West; therefore, I am not near any map borders restricting movement.
+3. Current health status of my unit is very low at 10.0%, and shield status is 0.0%.
+4. Visible enemy units:
+   - Enemy #2: stalker, health 100.0%, shield 57.5%, located to the East at distance 0.56 units, attackable, currently being attacked by me.
+   - Enemy #4 (shared minimap information): stalker, health 100%, shield 0%, location Southeast at about 0.47 units, not in direct sight range, no immediate threat observable.
+   No melee enemies are visible within 4 range.
+5. Visible allied units:
+   - Ally #0: stalker, health 77.5%, no shield, South, last action attacking Enemy #2.
+   - Ally #1: stalker, health 25.0%, no shield, North, last action attacking Enemy #2.
+   - Ally #3: zealot, health 100%, full shield, East, last action moving East.
+   - Ally #4: zealot, health 51.0%, no shield, East, last action attacking Enemy #2.
+   The zealots (Allies #3 and #4) are in frontline positions to the East, holding the line.
+6. I am currently attacking Enemy #2 at a close distance (0.56 units), well within shooting range (6), and positioned behind the allied zealots, who are East of me. No enemy melee units (zealots) are within 4 range, so immediate kiting is not necessary. My low health and shield suggests I should maintain formation behind zealots and focus fire on the enemy stalker.
+
+##Region_of_interest##:
+Enemy #2
+
+##Reasoning_of_region_of_interest##:
+1. Enemy #2 is a priority target since it is a ranged unit (stalker) within attack range and currently engaged by myself and other allied stalkers.
+2. The frontline allied zealots are positioned to block melee enemies, enabling me to safely attack from behind.
+3. There are no melee enemies within 4 range to require immediate kiting, so continuing to focus fire on the nearest enemy stalker supports the task of coordinated focus fire and maintaining formation behind zealots.
+4. Attacking Enemy #2 aligns with the strategy of focus firing on ranged enemies while preserved behind melee allies.
+2025-11-18 21:40:32,632 - INFO - Token Usage: {'prompt_tokens': 2543, 'completion_tokens': 542, 'total_tokens': 3085, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:40:32,632 - INFO - ================================================================================
+2025-11-18 21:40:32,800 - INFO - ================================================================================
+2025-11-18 21:40:32,800 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:40:32,800 - INFO - Response: ##Game_situation##:
+1. Unit_id is 4, unit type is zealot.
+2. Movement is available in all four cardinal directions (North, South, East, West), meaning no nearby map borders restricting movement.
+3. Health status is 50.999999%, shield status is 0.0%.
+4. Visible enemy units:
+   - Enemy #2: stalker, 100% health, 0% shield, Southeast direction, attackable by unit 4, last action unknown.
+   - Enemy #4: stalker, 100% health, 0% shield, South direction, not attackable currently by unit 4.
+5. Visible ally units:
+   - Ally #0: stalker, 77.5% health, 0% shield, West direction, last action attack targeting Enemy #2.
+   - Ally #1: stalker, 25% health, 0% shield, West direction, last action attack targeting Enemy #2.
+   - Ally #2: stalker, 10% health, 0% shield, West direction, last action attack targeting Enemy #2.
+   - Ally #3: zealot, 100% health, 100% shield, Northeast direction, last action move east.
+6. Your unit is not currently in optimal attack range (shoot range 2 units) for the enemies; Enemy #2 is attackable but likely near range limit; Enemy #4 is not attackable and located further south outside shoot range. Given melee nature, movement closer to enemies is needed rather than attacking immediately.
+
+##Region_of_interest##:
+Ally #3
+
+##Reasoning_of_region_of_interest##:
+1. The task instructs to perform a melee unit group formation maneuver prioritizing movement to the center of melee allies.
+2. Ally #3 is a zealot (melee) positioned close (0.1388 units) Northeast of unit 4, providing a frontline melee anchor.
+3. Concentrating around Ally #3 will help form a strong melee frontline before engaging enemies.
+4. This coordination minimizes isolated melee exposure and aligns with the allied melee count condition before initiating combat.
+2025-11-18 21:40:32,800 - INFO - Token Usage: {'prompt_tokens': 2446, 'completion_tokens': 442, 'total_tokens': 2888, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:40:32,800 - INFO - ================================================================================
+2025-11-18 21:40:33,722 - INFO - ================================================================================
+2025-11-18 21:40:33,722 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:40:33,722 - INFO - Response: ##Game_situation##:
+1. Your unit_id is 3 and unit type is zealot.
+2. Movement is available to the North, South, East, and West; no map border restrictions are present nearby.
+3. Your unit is at full health (100%) and full shield (100%).
+4. Enemy units visible are:
+   - Enemy #4: stalker, health 100%, shield 78.59%, located south at distance ~0.87 units, cannot be attacked yet (out of melee range).
+   - Enemy #2 (stalker) is also known from shared minimap info with full health and no shields, located slightly south of your position.
+   These enemies appear to be maintaining range, likely preparing to kite or engage.
+5. Ally units visible are:
+   - Ally #0 (stalker): 77.5% health, 0% shield, located southwest (~0.64 units), last action attacking enemy #2.
+   - Ally #1 (stalker): 25% health, 0% shield, west (~0.6 units), last action attacking enemy #2.
+   - Ally #2 (stalker): 10% health, 0% shield, west (~0.61 units), last action attacking enemy #2.
+   - Ally #4 (zealot): 51% health, 0% shield, southwest (~0.14 units), last action attacking enemy #2.
+   Allies are clustered west/southwest, focusing fire on enemy #2 with stalkers ranged attacks and zealot melee support.
+6. Your current position is outside attack range of visible enemies; you must reposition closer while maintaining formation with ally zealot (#4) who is within 0.2 units. The goal is to flank or move directly south to close the distance and enable melee attacks.
+
+##Region_of_interest##:
+Enemy #2
+
+##Reasoning_of_region_of_interest##:
+1. Enemy #2 is the primary target currently attacked by allies, making it the focus of coordinated engagement.
+2. Approaching enemy #2 efficiently allows you to support ally zealot #4 who is within close proximity and improve melee pressure.
+3. By moving to flank or close distance on enemy #2, you align with the current task to use melee positioning for engagement and maintain formation cohesion.
+4. Enemy #2 is within sight and not yet in melee range, so repositioning relative to this enemy will enable attacks soon.
+2025-11-18 21:40:33,722 - INFO - Token Usage: {'prompt_tokens': 2627, 'completion_tokens': 505, 'total_tokens': 3132, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:40:33,722 - INFO - ================================================================================
+2025-11-18 21:40:33,763 - INFO - ================================================================================
+2025-11-18 21:40:33,763 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:40:33,763 - INFO - Response: ##Game_situation##:
+1. Unit_id is 0. Unit type is stalker.
+2. No unavailable movement directions; can move North, South, East, and West, so no map borders are near.
+3. Health status is 77.5%, shield status is 0%.
+4. Enemy units visible:
+   - Enemy #2: stalker, health 100%, shield 0%, direction East, attackable (can be attacked), currently target of allied stalkers attacks.
+   - Enemy #4: stalker, health 100%, shield 0%, direction Southeast, visible in shared minimap but outside immediate shooting range, not attackable currently.
+   No enemy zealot visible or attackable within the current observation and shooting range.
+5. Ally units visible:
+   - Ally #1: stalker, health 25%, shield 0%, direction North, last action attacking enemy #2.
+   - Ally #2: stalker, health 10%, shield 0%, direction North, last action attacking enemy #2.
+   - Ally #3: zealot, health 100%, shield 0%, direction Northeast, last action moving east.
+   - Ally #4: zealot, health 51%, shield 0%, direction East, last action attacking enemy #2.
+6. Currently engaged and within shooting range of enemy #2 stalker (ranged threat), with allies focusing fire on this enemy. Positioning is close to optimal for attacking enemy #2. Enemy melee zealot threat within 4 units is not directly visible but allies include zealots as melee frontline. Stalker unit (self) should maintain distance to kite any melee threat and focus fire on enemy stalker to minimize ranged damage.
+
+##Region_of_interest##:
+Enemy #2
+
+##Reasoning_of_region_of_interest##:
+1. Enemy #2 is a stalker unit with full health seen within shooting range and is the primary ranged threat that needs to be prioritized as per the current task.
+2. Allies are already focusing fire on enemy #2, so coordinating additional focused fire will quickly mitigate ranged damage to the team.
+3. Kiting maneuver to maintain distance is appropriate because of possible nearby melee threats; focusing on the ranged enemy stalker supports this by minimizing enemy ranged attacks on the team.
+4. Enemy #4 stalker is visible on minimap but not yet attackable; priority is engagement on the current visible and attackable threats.
+5. No attackable zealots are visible; therefore, priority weighting is to increase focus on stalkers, especially enemy #2.
+2025-11-18 21:40:33,763 - INFO - Token Usage: {'prompt_tokens': 2578, 'completion_tokens': 525, 'total_tokens': 3103, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:40:33,763 - INFO - ================================================================================
+2025-11-18 21:40:33,766 - INFO - Information gathering completed for env 0
+2025-11-18 21:40:40,789 - INFO - ================================================================================
+2025-11-18 21:40:40,789 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:40:40,789 - INFO - Response: ##Info_summary##:
+1. Game Overview: The battle features a 5v5 Protoss vs. Protoss scenario with units focused around two enemy stalkers and allied stalkers and zealots. The engagements occur within close ranged sight and attack range, with Allies actively focus firing enemy stalkers.
+2. Your Situation: Your stalker (ID 1) has 25% health and no shield but is positioned within optimal shooting range of an enemy stalker (#2), with multiple allies nearby also attacking the same target. Movement options are open in all directions.
+3. Your Strategy: Focused attack on attackable enemy stalkers prioritizing focus fire for rapid elimination of high-threat ranged enemies, while maintaining position with allied support to maximize damage output and survival despite low HP.
+4. Ally's Strategy: Allies are also prioritizing engagement against the enemy stalkers; zealots provide frontline support; teammate stalkers and zealots coordinate attack, some employing attacking, some maneuvering for position.
+5. Enemy's Strategy: Enemy stalkers appear to cluster and defend while remaining within range to counterattack; the presence of multiple enemy stalkers suggests focus on ranged retaliation and maintaining positioning.
+6. Key Information: The presence of multiple ally ranged units nearby to support focus fire enables prioritization of attackable enemy stalkers by 1.5× multiplier; your unit remains in effective attack range; ally and enemy health vary—with some allies at full shield and health while some near depletion; melee zealots present to hold frontlines or flank.
+
+##Task_guidance##:
+Adjust focus_fire_weight to prioritize enemy Stalkers by 1.5× based on their high threat and immediate attackability where enemy stalker is within shoot range and allies (especially other ranged) are nearby to support focus fire.
+
+##Reasoning_of_task##:
+1. Enemy stalkers pose the greatest ranged threat within immediate attack range; focusing fire on them maximizes damage efficiency.
+2. Allies nearby, particularly other ranged units, enable coordinated focus fire increasing kill potential.
+3. Your stalker’s low health demands prioritizing durable targets quickly to reduce incoming damage.
+4. The task directly supports overall team goal to quickly defeat enemy units by removing high-threat enemies first.
+
+##Skill_guidance##:
+True
+
+##Reasoning_of_skill##:
+1. The current skill "stalker_focus_fire_priority_attackable_stalkers" precisely embodies the task by prioritizing attackable enemy stalkers with a 1.5× focus fire weight supported by nearby ranged allies.
+2. It accounts for distance, health, and ally presence to optimize target scoring and attack decisions.
+3. It promotes effective range combat coordination aligned with the current tactical situation.
+4. Therefore, the skill and task are fully aligned to achieve the immediate engagement and elimination of enemy stalkers.
+2025-11-18 21:40:40,789 - INFO - Token Usage: {'prompt_tokens': 10825, 'completion_tokens': 570, 'total_tokens': 11395, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:40:40,789 - INFO - ================================================================================
+2025-11-18 21:41:15,230 - INFO - ================================================================================
+2025-11-18 21:41:15,230 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:41:15,230 - INFO - Response: ##Info_summary##:
+1. Game Overview: The game is in a melee combat scenario where ally stalkers and zealots face enemy stalkers. The enemies are mostly ranged stalkers with no visible melee units. Your team has a mixed group of melee zealots and ranged stalkers who are engaged in attacking visible enemies.
+2. Your Situation: Your unit (zealot ID 4) is at about 51% health and no shield in the latest frame. Initially, you had full health and shield a few frames ago. You have melee range and must get close to attack enemies. You executed an attack on enemy stalker target 2 in frame 3 but have since taken damage.
+3. Your Strategy: The current strategy prioritizes moving toward the center of melee allies before engaging, ensuring the zealots form a strong frontline. You attack enemies only when enough melee allies are present and within range. You focus on high-value enemy stalkers and keep formation cohesion through movement and optimal positioning.
+4. Ally's Strategy: Allies (three stalkers and one zealot) focus on ranged attacks against enemy stalkers while holding frontline positions. Ally zealots maintain movement towards advantageous positions and protect the frontline, coordinating closely with you. Low-health stalkers continue focus firing on high-priority enemy stalkers.
+5. Enemy's Strategy: The enemy stalkers are grouped and hold ranged positions, trying to maintain distance from your melee units. They rely on their ranged attacks and shield health to deal damage while avoiding direct melee engagements.
+6. Key Information: Your zealot unit moved from full health and shield to half health and no shield, indicating engagement damage. Allies are concentrated nearby with full or near-full health except some stalkers showing reduced shield/health. No enemy melee units present, so engagement timing depends on melee ally count comparison. Movement towards melee ally center is key to avoid isolation and maximize frontline strength.
+
+##Task_guidance##:
+Implement a melee engagement rule to move aggressively towards the center of the allied zealots when the allied melee count within 2 units is equal or greater than the enemy melee count within the same radius; initiate attack only under these conditions to ensure coordinated frontline power and reduce exposure of isolated melee units.
+
+##Reasoning_of_task##:
+1. Coordinated melee engagement is essential to maximize damage output and survivability; attacking alone exposes zealots to ranged fire and possible defeat.
+2. The current situation has no visible enemy melee units, but enforcing melee group cohesion and conditional engagement prevents premature exposure.
+3. The task directly supports the goal of forming a robust frontline before attacking and aligns with the current strategic emphasis on melee coordination.
+4. Ensures timing of attack aligns with ally melee strength, enhancing chances of rapid enemy defeat and minimizing unnecessary damage.
+
+##Skill_guidance##:
+True
+
+##Reasoning_of_skill##:
+1. The current skill "race_protoss_zealot_navi_A_star_score_threat_weighting_default_center" is designed specifically for zealot melee combat, focusing on group coordination, threat-weighted target scoring, and movement towards melee allies’ center.
+2. It incorporates A* pathfinding towards melee allies and conditional engagement logic enforcing group cohesion before attacking, matching the newly emphasized task.
+3. The skill handles both movement and combat decisions in line with current task requirements, supporting effective frontline formation and engagement coordination.
+2025-11-18 21:41:15,230 - INFO - Token Usage: {'prompt_tokens': 7500, 'completion_tokens': 679, 'total_tokens': 8179, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:41:15,230 - INFO - ================================================================================
+2025-11-18 21:41:32,120 - INFO - ================================================================================
+2025-11-18 21:41:32,120 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:41:32,120 - INFO - Response: ##Info_summary##:
+1. Game Overview: The engagement is occurring in a protoss_5_vs_5 scenario where ally melee zealots and stalkers are coordinating to close the distance on enemy stalkers and zealots. Enemy units are mostly maintaining range, and your team is attempting to reposition aggressively for melee engagements.
+2. Your Situation: Your unit (zealot, ID 3) is at full health and shield, currently located just outside melee attack range of enemies. You have nearby allied zealot #4 within ~0.15 units and several stalkers positioned nearby. Movement options are open in all cardinal directions.
+3. Your Strategy: The priority is to move closer to enemy units, specifically flanking or closing distance on enemy stalkers and zealots while maintaining tight formation cohesion with ally zealots. You have been moving north and east progressively to adjust positioning without engaging prematurely.
+4. Ally's Strategy: Allies (zealot #4 and stalkers #0, #1, #2) focus on ranged attacks on enemy stalkers, while zealot #4 supports melee range pressure. Allies apply focus fire on a key enemy stalker (enemy #2), coordinating ranged and melee pressure.
+5. Enemy's Strategy: Enemy stalkers and zealots are positioned close but remain just out of melee range, likely to maximize kiting and ranged damage output to avoid engaging in melee disadvantage. Enemy stalker #4 has significant shields and health and is the primary threat.
+6. Key Information: Your unit is not yet in attack range but allied zealot #4 is close and attacking. Positioning is critical to flank and close gaps. Ally stalkers are damaged but still active focusing fire on enemy stalkers. Enemy is spread but clustered around key stalker units maintaining safe distances.
+
+##Task_guidance##:
+Implement a melee engagement positioning rule to move closer and flank enemy units when enemies are out of attack range and allied melee units (zealots) are within 0.2 units, improving closing distance to enable attacks while maintaining formation cohesion.
+
+##Reasoning_of_task##:
+1. The current task aligns with the immediate need to close distance in melee efficiently without losing formation integrity.
+2. Positioning and flanking around visible enemies just outside melee range is crucial to enable attacks and to support allied melee units already engaging.
+3. This sub-task will facilitate transitioning from positioning to engagement optimally, increasing damage output potential as enemies are pressured.
+4. Ally and your behavior follow this approach, so formalizing it ensures synchronized melee assault.
+5. No conflicting tasks are visible among allies that would prevent this positioning logic.
+
+##Skill_guidance##:
+True
+
+##Reasoning_of_skill##:
+1. The currently executing skill (race_protoss_zealot_navi_A_star_score_threat_weighting_default_center) is specifically designed for zealot melee combat and includes A* pathfinding for positioning and threat-weighted target scoring.
+2. It effectively supports movement toward melee engagement, calculates optimal target approach, and considers allied melee presence.
+3. The skill uses sophisticated threat and positional evaluation to close the gap while maintaining formation cohesion.
+4. Hence, it fully supports the task of moving closer and flanking enemy units while not attacking prematurely.
+2025-11-18 21:41:32,120 - INFO - Token Usage: {'prompt_tokens': 7889, 'completion_tokens': 660, 'total_tokens': 8549, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:41:32,120 - INFO - ================================================================================
+2025-11-18 21:41:47,381 - INFO - ================================================================================
+2025-11-18 21:41:47,381 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:41:47,381 - INFO - Response: ##Info_summary##:
+1. Game Overview: The current engagement in the protoss_5_vs_5 scenario involves mostly ranged stalkers from both sides and some melee zealots holding frontline positions. The enemy stalker unit #2 is the primary visible threat within shooting range. Your team’s zealots are holding the frontline while stalkers provide support from behind.
+2. Your Situation: Your stalker unit (#2) currently has very low health (10%) and no shields. Your position is behind allied zealots, with enemy stalkers within shooting range but no enemy melee units threatening immediate close combat. You are actively focused on attacking enemy stalkers within range.
+3. Your Strategy: Maintain a protected position behind allied zealots while focusing fire on attackable enemy stalkers. Since no enemy melee units are within 4 range, kiting is not immediately necessary. Preserve your unit as much as possible by staying behind melee allies and concentrating fire on priority ranged targets.
+4. Ally's Strategy: Allies are holding a solid frontline with zealots engaging melee and stalkers focusing fire on enemy ranged units, especially attackable stalkers. Allies are coordinated with formation and attack focus, supporting focus fire on enemy stalkers and holding ground with zealots.
+5. Enemy's Strategy: Enemy stalkers are maintaining ranged pressure, attempting to engage your stalkers and likely trying to push through your frontline or engage your ranged units while allied melee units hold the frontline.
+6. Key Information: Crucial factors include your stalker’s very low health necessitating protected positioning, presence of allied zealots holding frontline enabling your position behind them, and prioritizing attack on enemy stalkers within shooting range for efficient damage output and team survival.
+
+##Task_guidance##:
+Implement a protected ranged formation behind allied zealots maintaining position when no enemy melee units are within 4 range; focus fire on enemy stalkers within shooting range by adjusting focus_fire_weight to prioritize enemy stalkers by 1.5× and enforce kiting only if enemy melee units appear within 4 range.
+
+##Reasoning_of_task##:
+1. Your stalker unit is vulnerable due to low health and should remain protected behind melee frontline units until enemy melee threats emerge.
+2. Priority should remain on focusing fire against enemy stalkers to quickly reduce ranged threats.
+3. Since no enemy melee units are currently within threat range, kiting is not immediately necessary but should be ready to implement if melee enemies approach.
+4. This task supports maintaining formation cohesion while executing efficient ranged focus fire, maximizing survivability and damage output.
+
+##Skill_guidance##:
+True
+
+##Reasoning_of_skill##:
+1. The current skill "stalker_focus_fire_priority_attackable_stalkers" aligns well with the task as it enhances target scoring to focus strongly on enemy stalkers within shooting range.
+2. The skill takes into account ally support presence to maximize coordinated focus fire, which complements the strategy of positioning behind zealots.
+3. It allows for continued engagement without needing to change skill since no melee enemy units requiring kiting are present.
+4. The skill supports quick and efficient elimination of the ranged threat, consistent with the task objectives.
+2025-11-18 21:41:47,381 - INFO - Token Usage: {'prompt_tokens': 11316, 'completion_tokens': 638, 'total_tokens': 11954, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:41:47,381 - INFO - ================================================================================
+2025-11-18 21:42:04,757 - INFO - ================================================================================
+2025-11-18 21:42:04,757 - INFO - LLM RESPONSE (ASYNC)
+2025-11-18 21:42:04,757 - INFO - Response: ##Info_summary##:
+1. Game Overview: The current engagement features a Protoss stalker unit (self, unit_id 0) coordinating within a mixed team including stalkers and zealots against enemy stalkers and zealots, with the focus on eliminating enemy stalkers who represent the ranged threat and handling nearby melee threats, namely zealots. Allies show reduced health and shields indicating ongoing skirmishes. No enemy zealots are directly visible in recent observations, but melee threats are acknowledged, prompting kiting and focus-fire tactics.
+2. Your Situation: The stalker (unit_id 0) is at 77.5% health with no shields, within shooting range of enemy stalker #2 and focusing fire on it. Movement options are unobstructed in all directions. Its positioning supports kiting from any potential melee threat and maximizing damage output on the enemy stalker.
+3. Your Strategy: Concentrate fire on attackable enemy stalkers by elevating their priority, enabled by the current skill that increases scoring for stalkers by 1.5× when supported by nearby allies. Maintain optimal distance (kiting behavior) primarily to avoid melee zealots within a 4-unit threat range. The goal is to reduce enemy ranged damage and neutralize the highest damage threat effectively before handling melee.
+4. Ally's Strategy: Allies are also focusing fire on enemy stalker #2, though their health and shields are decreasing, showing frontline engagement. Some zealots are moving or holding position to provide melee support and a frontline to protect ranged units. Allies are likely executing melee group formations and coordinated attacks to concentrate melee and ranged damage on priority enemy units.
+5. Enemy's Strategy: Enemy stalkers represent the ranged threat and are focusing fire while maintaining positions. Enemy zealots serve as melee threats, though none are visible currently within shooting range. Enemy likely uses melee units to close in for damage while stalkers provide ranged support.
+6. Key Information: 
+   - The immediate focus is on prioritizing enemy stalkers for focused fire to minimize ranged damage.
+   - Kiting tactics are essential to maintain distance from melee zealots.
+   - Allies support concentration on enemy stalkers with melee frontline support.
+   - Unit health and shield values indicate active combat and the necessity to coordinate attacks and positioning optimally.
+   - The chosen skill strongly supports target prioritization on enemy stalkers, aligning with the tactical goals.
+
+##Task_guidance##:
+Adjust unit_priorities to increase priority for enemy stalkers by 1.5× and zealots by 1.3× during current engagement based on their threat types, while implementing kiting behavior that maintains optimal distance from enemy melee zealots within 4 units, concentrating fire on enemy stalkers to reduce ranged damage impact.
+
+##Reasoning_of_task##:
+1. Prioritizing enemy stalkers ensures elimination of the highest ranged threat, which is critical for reducing incoming damage to allied ranged units.
+2. Increasing zealot priority slightly accounts for their melee threat, so that the stalker will also consider them in target scoring when visible.
+3. Kiting behavior is important to avoid melee damage from zealots within close range.
+4. This sub-task complements ongoing ally tactics, enabling coordinated focus fire and position management.
+
+##Skill_guidance##:
+True
+
+##Reasoning_of_skill##:
+1. The current skill explicitly enhances priority for attackable enemy stalkers by 1.5× when supported by nearby allies, directly supporting the focal target prioritization.
+2. It includes modifiers for effectiveness based on distance and allied ranged support, matching the needed coordination in focus fire.
+3. The skill incorporates control logic that supports kiting and maintaining safe distances especially from melee threats.
+4. The skill’s operation aligns well with the current task demands, making a new skill implementation unnecessary.
+2025-11-18 21:42:04,757 - INFO - Token Usage: {'prompt_tokens': 10950, 'completion_tokens': 770, 'total_tokens': 11720, 'system_fingerprint': 'fp_4c2851f862'}
+2025-11-18 21:42:04,757 - INFO - ================================================================================
+2025-11-18 21:42:22,375 - INFO - Executing skill for env 0
+2025-11-18 21:42:22,376 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:42:22,380 - INFO - Skill executed, action: 4
+2025-11-18 21:42:22,474 - INFO - Executing skill for env 0
+2025-11-18 21:42:22,474 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:42:22,475 - INFO - Skill executed, action: 8
+2025-11-18 21:42:22,567 - INFO - Executing skill for env 0
+2025-11-18 21:42:22,567 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:42:22,568 - INFO - Skill executed, action: 8
+2025-11-18 21:42:22,659 - INFO - Executing skill for env 0
+2025-11-18 21:42:22,659 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:42:22,660 - INFO - Skill executed, action: 8
+2025-11-18 21:42:22,752 - INFO - Executing skill for env 0
+2025-11-18 21:42:22,753 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:42:22,753 - INFO - Skill executed, action: 8
+2025-11-18 21:42:22,846 - INFO - Executing skill for env 0
+2025-11-18 21:42:22,847 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:42:22,853 - INFO - Skill executed, action: 4
+2025-11-18 21:42:22,964 - INFO - Executing skill for env 0
+2025-11-18 21:42:22,964 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:42:22,965 - INFO - Skill executed, action: 10
+2025-11-18 21:42:23,073 - INFO - Executing skill for env 0
+2025-11-18 21:42:23,073 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:42:23,074 - INFO - Skill executed, action: 4
+2025-11-18 21:42:23,181 - INFO - Executing skill for env 0
+2025-11-18 21:42:23,182 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:42:23,182 - INFO - Skill executed, action: 10
+2025-11-18 21:42:23,280 - INFO - Executing skill for env 0
+2025-11-18 21:42:23,280 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:42:23,281 - INFO - Skill executed, action: 10
+2025-11-18 21:42:23,373 - INFO - Executing skill for env 0
+2025-11-18 21:42:23,373 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:42:23,374 - INFO - Skill executed, action: 10
+2025-11-18 21:42:23,472 - INFO - Executing skill for env 0
+2025-11-18 21:42:23,472 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:42:23,473 - INFO - Skill executed, action: 10
+2025-11-18 21:42:23,562 - INFO - Executing skill for env 0
+2025-11-18 21:42:23,563 - INFO - Executing skill: stalker_focus_fire_priority_attackable_stalkers
+2025-11-18 21:42:23,563 - INFO - Skill executed, action: 10
+2025-11-18 21:42:24,112 - INFO - 
+============================================================
+2025-11-18 21:42:24,112 - INFO - Token Stats - Episode 1
+2025-11-18 21:42:24,112 - INFO - ============================================================
+2025-11-18 21:42:24,112 - INFO - Episode Total Tokens: 216,505
+2025-11-18 21:42:24,112 - INFO - Steps in Episode: 30
+2025-11-18 21:42:24,112 - INFO - Average Tokens per Step: 7216.83
+2025-11-18 21:42:24,112 - INFO - ============================================================
+
